@@ -1,18 +1,8 @@
 `<job-level>`
 
 **Job:** e2e-kserve-module · **Repo:** opendatahub-io/kserve (midstream)
-**Confirmed:** 0 · **Suspected:** 6
-**First seen:** 2026-10-30T17:00:29+00:00 · **Last seen:** 2026-11-20T19:25:11+00:00 · **Tracking since:** 2026-07-07T15:21:10+00:00
-
-### suspected (base_moved) at `6f309394888a`
-- **FAIL** 2026-10-30T02:22:42+00:00 · build `2115974701539921920` · branch `master` · base `b8a7dcc6e5f9` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2109/pull-ci-opendatahub-io-kserve-master-e2e-kserve-module/2115974701539921920)
-  - no results file: setup_failure
-- **PASS** 2026-10-30T17:00:29+00:00 · build `2116187617761431552` · branch `master` · base `20376b43e186` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2109/pull-ci-opendatahub-io-kserve-master-e2e-kserve-module/2116187617761431552)
-
-### suspected (base_moved) at `d1751b2516ca`
-- **FAIL** 2026-10-30T15:13:01+00:00 · build `2116183032795762688` · branch `master` · base `277d961b85da` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2113/pull-ci-opendatahub-io-kserve-master-e2e-kserve-module/2116183032795762688)
-  - no results file: setup_failure
-- **PASS** 2026-10-30T17:07:54+00:00 · build `2116189723339788288` · branch `master` · base `20376b43e186` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2113/pull-ci-opendatahub-io-kserve-master-e2e-kserve-module/2116189723339788288)
+**Confirmed:** 0 · **Suspected:** 4
+**First seen:** 2026-11-05T21:11:15+00:00 · **Last seen:** 2026-11-20T19:25:11+00:00 · **Tracking since:** 2026-07-07T15:21:10+00:00
 
 ### suspected (same_base) at `6d666e638f89`
 - **FAIL** 2026-11-05T19:07:44+00:00 · build `2118390661748101120` · branch `master` · base `77be385bdaa4` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2145/pull-ci-opendatahub-io-kserve-master-e2e-kserve-module/2118390661748101120)

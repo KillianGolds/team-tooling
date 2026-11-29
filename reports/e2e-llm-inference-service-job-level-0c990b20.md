@@ -1,16 +1,8 @@
 `<job-level>`
 
 **Job:** e2e-llm-inference-service · **Repo:** opendatahub-io/kserve (midstream)
-**Confirmed:** 4 · **Suspected:** 7
-**First seen:** 2026-10-30T12:04:48+00:00 · **Last seen:** 2026-11-26T09:51:34+00:00 · **Tracking since:** 2026-07-19T09:42:38+00:00
-
-### confirmed (same_base) at `d1751b2516ca`
-- **FAIL** 2026-10-30T09:57:40+00:00 · build `2116072593621520384` · branch `master` · base `c6f8caad6b3d` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2113/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2116072593621520384)
-- **PASS** 2026-10-30T12:04:48+00:00 · build `2116114472652247040` · branch `master` · base `c6f8caad6b3d` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2113/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2116114472652247040)
-
-### suspected (base_moved) at `6f309394888a`
-- **FAIL** 2026-10-30T01:42:17+00:00 · build `2115953395868110848` · branch `master` · base `b8a7dcc6e5f9` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2109/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2115953395868110848)
-- **PASS** 2026-10-30T14:40:23+00:00 · build `2116152769000771584` · branch `master` · base `ad57c8e98703` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2109/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2116152769000771584)
+**Confirmed:** 3 · **Suspected:** 6
+**First seen:** 2026-10-30T21:30:15+00:00 · **Last seen:** 2026-11-26T09:51:34+00:00 · **Tracking since:** 2026-07-19T09:42:38+00:00
 
 ### suspected (base_moved) at `642956109907`
 - **FAIL** 2026-10-30T21:30:15+00:00 · build `2116252517988831232` · branch `master` · base `dbd2476df3bb` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2144/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2116252517988831232)

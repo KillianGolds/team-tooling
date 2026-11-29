@@ -1,13 +1,8 @@
 `llmisvc/test_llm_model_routing_only.py::test_model_based_routing_only[cluster_single_node-cluster_cpu-gateway]`
 
 **Job:** e2e-llm-inference-service · **Repo:** opendatahub-io/kserve (midstream)
-**Confirmed:** 4 · **Suspected:** 1
-**First seen:** 2026-10-30T12:04:48+00:00 · **Last seen:** 2026-11-26T09:51:34+00:00 · **Tracking since:** 2026-10-13T14:19:46+00:00
-
-### confirmed (same_base) at `d1751b2516ca`
-- **FAIL** 2026-10-30T09:57:40+00:00 · build `2116072593621520384` · branch `master` · base `c6f8caad6b3d` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2113/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2116072593621520384)
-  - `AssertionError: ❌ Failed to call model: HTTPConnectionPool(host='acbb30aca2e744d0db4b5bdf2cea2fbd-946807991.us-east-1.elb.amazonaws.com', port=80): Max retries exceeded with url: /v1/completions (Caus`
-- **PASS** 2026-10-30T12:04:48+00:00 · build `2116114472652247040` · branch `master` · base `c6f8caad6b3d` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2113/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2116114472652247040)
+**Confirmed:** 3 · **Suspected:** 1
+**First seen:** 2026-10-30T21:30:15+00:00 · **Last seen:** 2026-11-26T09:51:34+00:00 · **Tracking since:** 2026-10-13T14:19:46+00:00
 
 ### suspected (base_moved) at `642956109907`
 - **FAIL** 2026-10-30T21:30:15+00:00 · build `2116252517988831232` · branch `master` · base `dbd2476df3bb` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2144/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2116252517988831232)
