@@ -1,8 +1,8 @@
 `<job-level>`
 
 **Job:** e2e-predictor · **Repo:** opendatahub-io/kserve (midstream)
-**Confirmed:** 0 · **Suspected:** 6
-**First seen:** 2026-11-05T18:52:01+00:00 · **Last seen:** 2026-11-25T17:34:37+00:00 · **Tracking since:** 2026-07-14T03:59:14+00:00
+**Confirmed:** 1 · **Suspected:** 6
+**First seen:** 2026-11-05T18:52:01+00:00 · **Last seen:** 2026-12-02T23:33:52+00:00 · **Tracking since:** 2026-07-14T03:59:14+00:00
 
 ### suspected (same_base) at `6d666e638f89`
 - **FAIL** 2026-11-05T17:35:56+00:00 · build `2118396368518123520` · branch `master` · base `77be385bdaa4` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2145/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2118396368518123520)
@@ -32,3 +32,8 @@
 - **FAIL** 2026-11-25T16:14:31+00:00 · build `2125618474460909568` · branch `master` · base `ddb1c88a6828` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2206/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2125618474460909568)
   - no results file: setup_failure
 - **PASS** 2026-11-25T17:34:37+00:00 · build `2125628673104023552` · branch `master` · base `ddb1c88a6828` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2206/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2125628673104023552)
+
+### confirmed (same_base) at `797ba3a991ea`
+- **FAIL** 2026-12-02T18:26:06+00:00 · build `2128174635458498560` · branch `master` · base `ddb1c88a6828` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2210/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2128174635458498560)
+  - `failed step: e2e-predictor`
+- **PASS** 2026-12-02T23:33:52+00:00 · build `2128254142307635200` · branch `master` · base `ddb1c88a6828` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2210/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2128254142307635200)

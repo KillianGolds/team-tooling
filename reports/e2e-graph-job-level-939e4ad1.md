@@ -2,12 +2,7 @@
 
 **Job:** e2e-graph · **Repo:** opendatahub-io/kserve (midstream)
 **Confirmed:** 1 · **Suspected:** 5
-**First seen:** 2026-11-02T17:09:48+00:00 · **Last seen:** 2026-11-19T17:08:59+00:00 · **Tracking since:** 2026-07-06T13:12:18+00:00
-
-### suspected (same_base) at `631682ef03a1`
-- **FAIL** 2026-11-02T15:29:12+00:00 · build `2117262292411224064` · branch `master` · base `4564a985cd5f` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2144/pull-ci-opendatahub-io-kserve-master-e2e-graph/2117262292411224064)
-  - no results file: setup_failure
-- **PASS** 2026-11-02T17:09:48+00:00 · build `2117283965206269952` · branch `master` · base `4564a985cd5f` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2144/pull-ci-opendatahub-io-kserve-master-e2e-graph/2117283965206269952)
+**First seen:** 2026-11-05T19:09:58+00:00 · **Last seen:** 2026-12-02T13:08:18+00:00 · **Tracking since:** 2026-07-06T13:12:18+00:00
 
 ### suspected (same_base) at `6d666e638f89`
 - **FAIL** 2026-11-05T17:33:45+00:00 · build `2118390661710352384` · branch `master` · base `77be385bdaa4` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2145/pull-ci-opendatahub-io-kserve-master-e2e-graph/2118390661710352384)
@@ -32,3 +27,9 @@
 - **FAIL** 2026-11-18T19:16:40+00:00 · build `2123130450028269568` · branch `stable-2.x` · base `938d98ba5f04` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2190/pull-ci-opendatahub-io-kserve-stable-2.x-e2e-graph/2123130450028269568)
   - no results file: setup_failure
 - **PASS** 2026-11-19T17:08:59+00:00 · build `2123445340039286784` · branch `stable-2.x` · base `938d98ba5f04` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2190/pull-ci-opendatahub-io-kserve-stable-2.x-e2e-graph/2123445340039286784)
+
+### suspected (same_base) at `c99951b0c1e6`
+- **FAIL** 2026-12-02T11:27:58+00:00 · build `2128082995595186176` · branch `master` · base `ddb1c88a6828` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/1928/pull-ci-opendatahub-io-kserve-master-e2e-graph/2128082995595186176)
+  - no results file: setup_failure
+  - `failed step: hypershift-hostedcluster-create-hostedcluster`
+- **PASS** 2026-12-02T13:08:18+00:00 · build `2128093422626541568` · branch `master` · base `ddb1c88a6828` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/1928/pull-ci-opendatahub-io-kserve-master-e2e-graph/2128093422626541568)

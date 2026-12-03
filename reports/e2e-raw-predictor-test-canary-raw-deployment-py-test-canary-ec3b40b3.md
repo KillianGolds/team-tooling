@@ -1,13 +1,8 @@
 `predictor/test_canary_raw_deployment.py::test_canary_rollback`
 
 **Job:** e2e-raw · **Repo:** opendatahub-io/kserve (midstream)
-**Confirmed:** 2 · **Suspected:** 0
-**First seen:** 2026-11-02T17:40:14+00:00 · **Last seen:** 2026-11-06T23:49:37+00:00 · **Tracking since:** 2026-09-03T20:06:48+00:00
-
-### confirmed (same_base) at `631682ef03a1`
-- **FAIL** 2026-11-02T16:30:29+00:00 · build `2117275205809213440` · branch `master` · base `4564a985cd5f` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2144/pull-ci-opendatahub-io-kserve-master-e2e-raw/2117275205809213440)
-  - `RuntimeError: Timeout to start the InferenceService isvc-canary-rollback for expected generation 2.                                The InferenceService is as following: {'apiVersion': 'serving.kserve.`
-- **PASS** 2026-11-02T17:40:14+00:00 · build `2117294070505148416` · branch `master` · base `4564a985cd5f` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2144/pull-ci-opendatahub-io-kserve-master-e2e-raw/2117294070505148416)
+**Confirmed:** 1 · **Suspected:** 0
+**First seen:** 2026-11-06T23:49:37+00:00 · **Last seen:** 2026-11-06T23:49:37+00:00 · **Tracking since:** 2026-09-03T20:06:48+00:00
 
 ### confirmed (same_base) at `240f791134f1`
 - **FAIL** 2026-11-06T18:12:27+00:00 · build `2118753183047094272` · branch `master` · base `a16b6ca93e10` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2147/pull-ci-opendatahub-io-kserve-master-e2e-raw/2118753183047094272)

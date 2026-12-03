@@ -1,8 +1,8 @@
 `<job-level>`
 
 **Job:** e2e-llm-inference-service · **Repo:** opendatahub-io/kserve (midstream)
-**Confirmed:** 2 · **Suspected:** 4
-**First seen:** 2026-11-05T20:06:25+00:00 · **Last seen:** 2026-11-26T09:51:34+00:00 · **Tracking since:** 2026-07-19T09:42:38+00:00
+**Confirmed:** 3 · **Suspected:** 4
+**First seen:** 2026-11-05T20:06:25+00:00 · **Last seen:** 2026-12-02T20:53:38+00:00 · **Tracking since:** 2026-07-19T09:42:38+00:00
 
 ### suspected (same_base) at `9428f159de71`
 - **FAIL** 2026-11-05T17:53:46+00:00 · build `2118397249850445824` · branch `master` · base `77be385bdaa4` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2147/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2118397249850445824)
@@ -32,3 +32,8 @@
 - **FAIL** 2026-11-25T17:54:21+00:00 · build `2125618474280554496` · branch `master` · base `ddb1c88a6828` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2206/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2125618474280554496)
   - `failed step: e2e-llm-inference-service`
 - **PASS** 2026-11-26T09:51:34+00:00 · build `2125861157829873664` · branch `master` · base `ddb1c88a6828` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2206/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2125861157829873664)
+
+### confirmed (same_base) at `39b9d0bd9662`
+- **FAIL** 2026-12-02T18:09:08+00:00 · build `2128155942842273792` · branch `master` · base `ddb1c88a6828` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2206/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2128155942842273792)
+  - `failed step: e2e-llm-inference-service`
+- **PASS** 2026-12-02T20:53:38+00:00 · build `2128203952741683200` · branch `master` · base `ddb1c88a6828` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2206/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2128203952741683200)
