@@ -1,8 +1,8 @@
 `<job-level>`
 
 **Job:** e2e-predictor · **Repo:** opendatahub-io/kserve (midstream)
-**Confirmed:** 1 · **Suspected:** 4
-**First seen:** 2026-11-10T17:32:36+00:00 · **Last seen:** 2026-12-02T23:33:52+00:00 · **Tracking since:** 2026-07-14T03:59:14+00:00
+**Confirmed:** 1 · **Suspected:** 5
+**First seen:** 2026-11-10T17:32:36+00:00 · **Last seen:** 2026-12-08T00:21:41+00:00 · **Tracking since:** 2026-07-14T03:59:14+00:00
 
 ### suspected (same_base) at `878f54086cfa`
 - **FAIL** 2026-11-10T13:22:03+00:00 · build `2120137996333223936` · branch `master` · base `a16b6ca93e10` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2147/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2120137996333223936)
@@ -28,3 +28,9 @@
 - **FAIL** 2026-12-02T18:26:06+00:00 · build `2128174635458498560` · branch `master` · base `ddb1c88a6828` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2210/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2128174635458498560)
   - `failed step: e2e-predictor`
 - **PASS** 2026-12-02T23:33:52+00:00 · build `2128254142307635200` · branch `master` · base `ddb1c88a6828` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2210/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2128254142307635200)
+
+### suspected (same_base) at `3548ca731024`
+- **FAIL** 2026-12-07T19:48:54+00:00 · build `2130023992034070528` · branch `master` · base `2b03e46a6e0d` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2215/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2130023992034070528)
+  - no results file: setup_failure
+  - `failed step: hypershift-hostedcluster-create-hostedcluster`
+- **PASS** 2026-12-08T00:21:41+00:00 · build `2130075119089881088` · branch `master` · base `2b03e46a6e0d` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2215/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2130075119089881088)

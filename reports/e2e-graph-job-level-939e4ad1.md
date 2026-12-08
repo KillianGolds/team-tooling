@@ -1,8 +1,8 @@
 `<job-level>`
 
 **Job:** e2e-graph · **Repo:** opendatahub-io/kserve (midstream)
-**Confirmed:** 1 · **Suspected:** 4
-**First seen:** 2026-11-10T17:40:40+00:00 · **Last seen:** 2026-12-04T15:36:18+00:00 · **Tracking since:** 2026-07-06T13:12:18+00:00
+**Confirmed:** 1 · **Suspected:** 5
+**First seen:** 2026-11-10T17:40:40+00:00 · **Last seen:** 2026-12-07T20:45:37+00:00 · **Tracking since:** 2026-07-06T13:12:18+00:00
 
 ### suspected (same_base) at `878f54086cfa`
 - **FAIL** 2026-11-10T13:21:46+00:00 · build `2120137996270309376` · branch `master` · base `a16b6ca93e10` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2147/pull-ci-opendatahub-io-kserve-master-e2e-graph/2120137996270309376)
@@ -29,3 +29,9 @@
 - **FAIL** 2026-12-04T07:01:17+00:00 · build `2128726010156290048` · branch `master` · base `2b03e46a6e0d` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2206/pull-ci-opendatahub-io-kserve-master-e2e-graph/2128726010156290048)
   - `failed step: e2e-graph`
 - **PASS** 2026-12-04T15:36:18+00:00 · build `2128855728025243648` · branch `master` · base `2b03e46a6e0d` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2206/pull-ci-opendatahub-io-kserve-master-e2e-graph/2128855728025243648)
+
+### suspected (same_base) at `3548ca731024`
+- **FAIL** 2026-12-07T15:40:43+00:00 · build `2129964168818724864` · branch `master` · base `2b03e46a6e0d` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2215/pull-ci-opendatahub-io-kserve-master-e2e-graph/2129964168818724864)
+  - no results file: setup_failure
+  - `failed step: Build image kserve-controller from the repository`
+- **PASS** 2026-12-07T20:45:37+00:00 · build `2130023987843960832` · branch `master` · base `2b03e46a6e0d` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2215/pull-ci-opendatahub-io-kserve-master-e2e-graph/2130023987843960832)

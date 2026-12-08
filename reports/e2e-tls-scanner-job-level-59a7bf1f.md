@@ -1,8 +1,8 @@
 `<job-level>`
 
 **Job:** e2e-tls-scanner · **Repo:** opendatahub-io/kserve (midstream)
-**Confirmed:** 0 · **Suspected:** 5
-**First seen:** 2026-11-10T22:15:15+00:00 · **Last seen:** 2026-12-02T23:26:34+00:00
+**Confirmed:** 0 · **Suspected:** 6
+**First seen:** 2026-11-10T22:15:15+00:00 · **Last seen:** 2026-12-08T00:13:32+00:00
 
 ### suspected (base_moved) at `ef1b82b47269`
 - **FAIL** 2026-11-10T22:15:15+00:00 · build `2120273942777171968` · branch `master` · base `e0c6c8559bd7` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2147/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2120273942777171968)
@@ -30,3 +30,9 @@
   - no results file: setup_failure
   - `failed step: hypershift-hostedcluster-create-hostedcluster`
 - **PASS** 2026-12-02T23:26:34+00:00 · build `2128254142345383936` · branch `master` · base `ddb1c88a6828` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2210/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2128254142345383936)
+
+### suspected (same_base) at `3548ca731024`
+- **FAIL** 2026-12-07T20:22:57+00:00 · build `2130023997071429632` · branch `master` · base `2b03e46a6e0d` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2215/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2130023997071429632)
+  - no results file: test_failure
+  - `failed step: setup-llmisvc`
+- **PASS** 2026-12-08T00:13:32+00:00 · build `2130075124957712384` · branch `master` · base `2b03e46a6e0d` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2215/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2130075124957712384)
