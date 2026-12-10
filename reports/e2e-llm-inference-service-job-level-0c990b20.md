@@ -1,8 +1,8 @@
 `<job-level>`
 
 **Job:** e2e-llm-inference-service · **Repo:** opendatahub-io/kserve (midstream)
-**Confirmed:** 2 · **Suspected:** 5
-**First seen:** 2026-11-10T22:15:14+00:00 · **Last seen:** 2026-12-08T05:26:09+00:00 · **Tracking since:** 2026-07-19T09:42:38+00:00
+**Confirmed:** 2 · **Suspected:** 6
+**First seen:** 2026-11-10T22:15:14+00:00 · **Last seen:** 2026-12-09T16:43:42+00:00 · **Tracking since:** 2026-07-19T09:42:38+00:00
 
 ### suspected (base_moved) at `ef1b82b47269`
 - **FAIL** 2026-11-10T22:15:14+00:00 · build `2120273942596816896` · branch `master` · base `e0c6c8559bd7` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2147/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2120273942596816896)
@@ -40,3 +40,9 @@
   - no results file: test_failure
   - `failed step: e2e-llm-inference-service`
 - **PASS** 2026-12-08T05:26:09+00:00 · build `2130140973739544576` · branch `master` · base `aab5394e476f` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2219/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2130140973739544576)
+
+### suspected (same_base) at `1a38b5f4dafe`
+- **FAIL** 2026-12-09T13:33:42+00:00 · build `2130650707911512064` · branch `master` · base `a4ecd30db944` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2130650707911512064)
+  - no results file: setup_failure
+  - `failed step: hypershift-hostedcluster-create-hostedcluster`
+- **PASS** 2026-12-09T16:43:42+00:00 · build `2130671976409206784` · branch `master` · base `a4ecd30db944` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2130671976409206784)

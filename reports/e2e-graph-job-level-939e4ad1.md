@@ -1,8 +1,8 @@
 `<job-level>`
 
 **Job:** e2e-graph · **Repo:** opendatahub-io/kserve (midstream)
-**Confirmed:** 1 · **Suspected:** 9
-**First seen:** 2026-11-10T17:40:40+00:00 · **Last seen:** 2026-12-08T19:08:49+00:00 · **Tracking since:** 2026-07-06T13:12:18+00:00
+**Confirmed:** 1 · **Suspected:** 10
+**First seen:** 2026-11-10T17:40:40+00:00 · **Last seen:** 2026-12-09T16:00:30+00:00 · **Tracking since:** 2026-07-06T13:12:18+00:00
 
 ### suspected (same_base) at `878f54086cfa`
 - **FAIL** 2026-11-10T13:21:46+00:00 · build `2120137996270309376` · branch `master` · base `a16b6ca93e10` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2147/pull-ci-opendatahub-io-kserve-master-e2e-graph/2120137996270309376)
@@ -58,3 +58,9 @@
 - **FAIL** 2026-11-16T19:35:59+00:00 · build `2122405865309868032` · branch `master` · base `e0c6c8559bd7` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2062/pull-ci-opendatahub-io-kserve-master-e2e-graph/2122405865309868032)
   - no results file: setup_failure
 - **PASS** 2026-12-08T19:08:49+00:00 · build `2130349444376301568` · branch `master` · base `aab5394e476f` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2062/pull-ci-opendatahub-io-kserve-master-e2e-graph/2130349444376301568)
+
+### suspected (same_base) at `1a38b5f4dafe`
+- **FAIL** 2026-12-09T13:33:11+00:00 · build `2130650706233790464` · branch `master` · base `a4ecd30db944` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-graph/2130650706233790464)
+  - no results file: setup_failure
+  - `failed step: hypershift-hostedcluster-create-hostedcluster`
+- **PASS** 2026-12-09T16:00:30+00:00 · build `2130671976354680832` · branch `master` · base `a4ecd30db944` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-graph/2130671976354680832)
