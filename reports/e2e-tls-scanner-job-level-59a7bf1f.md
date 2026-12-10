@@ -2,12 +2,7 @@
 
 **Job:** e2e-tls-scanner · **Repo:** opendatahub-io/kserve (midstream)
 **Confirmed:** 0 · **Suspected:** 8
-**First seen:** 2026-11-10T22:15:15+00:00 · **Last seen:** 2026-12-09T15:47:58+00:00
-
-### suspected (base_moved) at `ef1b82b47269`
-- **FAIL** 2026-11-10T22:15:15+00:00 · build `2120273942777171968` · branch `master` · base `e0c6c8559bd7` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2147/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2120273942777171968)
-  - no results file: setup_failure
-- **PASS** 2026-11-10T20:05:40+00:00 · build `2120227186341318656` · branch `master` · base `12508378db40` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2147/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2120227186341318656)
+**First seen:** 2026-11-19T01:17:37+00:00 · **Last seen:** 2026-12-10T17:35:08+00:00 · **Tracking since:** 2026-11-10T22:15:15+00:00
 
 ### suspected (same_base) at `b1ad82800506`
 - **FAIL** 2026-11-17T21:27:52+00:00 · build `2122778359002828800` · branch `master` · base `68c4696cf142` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2164/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2122778359002828800)
@@ -48,3 +43,9 @@
   - no results file: setup_failure
   - `failed step: hypershift-hostedcluster-create-hostedcluster`
 - **PASS** 2026-12-09T15:47:58+00:00 · build `2130671976472121344` · branch `master` · base `a4ecd30db944` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2130671976472121344)
+
+### suspected (same_base) at `206dc003b9d1`
+- **FAIL** 2026-12-10T16:26:59+00:00 · build `2131051546958368768` · branch `master` · base `d195676cd4f8` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2206/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2131051546958368768)
+  - no results file: setup_failure
+  - `failed step: hypershift-hostedcluster-create-hostedcluster`
+- **PASS** 2026-12-10T17:35:08+00:00 · build `2131066513489137664` · branch `master` · base `d195676cd4f8` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2206/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2131066513489137664)
