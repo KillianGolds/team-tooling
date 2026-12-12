@@ -1,8 +1,8 @@
 `<job-level>`
 
 **Job:** e2e-raw · **Repo:** opendatahub-io/kserve (midstream)
-**Confirmed:** 0 · **Suspected:** 7
-**First seen:** 2026-11-19T17:11:05+00:00 · **Last seen:** 2026-12-08T18:52:01+00:00 · **Tracking since:** 2026-06-30T15:29:19+00:00
+**Confirmed:** 0 · **Suspected:** 8
+**First seen:** 2026-11-19T17:11:05+00:00 · **Last seen:** 2026-12-11T22:11:35+00:00 · **Tracking since:** 2026-06-30T15:29:19+00:00
 
 ### suspected (same_base) at `f1a35d768636`
 - **FAIL** 2026-11-18T19:16:40+00:00 · build `2123130450124738560` · branch `stable-2.x` · base `938d98ba5f04` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2190/pull-ci-opendatahub-io-kserve-stable-2.x-e2e-raw/2123130450124738560)
@@ -42,3 +42,9 @@
 - **FAIL** 2026-11-16T19:36:42+00:00 · build `2122405865376976896` · branch `master` · base `e0c6c8559bd7` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2062/pull-ci-opendatahub-io-kserve-master-e2e-raw/2122405865376976896)
   - no results file: setup_failure
 - **PASS** 2026-12-08T18:52:01+00:00 · build `2130349444443410432` · branch `master` · base `aab5394e476f` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2062/pull-ci-opendatahub-io-kserve-master-e2e-raw/2130349444443410432)
+
+### suspected (same_base) at `4b182079e578`
+- **FAIL** 2026-12-11T21:16:04+00:00 · build `2131493092228861952` · branch `release-v0.17` · base `8d4f7da1ca01` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2194/pull-ci-opendatahub-io-kserve-release-v0.17-e2e-raw/2131493092228861952)
+  - no results file: setup_failure
+  - `failed step: hypershift-hostedcluster-create-hostedcluster`
+- **PASS** 2026-12-11T22:11:35+00:00 · build `2131498544014561280` · branch `release-v0.17` · base `8d4f7da1ca01` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2194/pull-ci-opendatahub-io-kserve-release-v0.17-e2e-raw/2131498544014561280)

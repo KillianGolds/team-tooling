@@ -1,0 +1,10 @@
+`llmisvc/test_llm_auth.py::test_llm_auth_disabled_no_token_required[cluster_cpu-cluster_single_node-auth-disabled]`
+
+**Job:** e2e-llm-inference-service · **Repo:** opendatahub-io/kserve (midstream)
+**Confirmed:** 1 · **Suspected:** 0
+**First seen:** 2026-12-11T16:31:27+00:00 · **Last seen:** 2026-12-11T16:31:27+00:00
+
+### confirmed (same_base) at `bcf57f2ab821`
+- **FAIL** 2026-12-10T21:07:03+00:00 · build `2131090038929231872` · branch `master` · base `d195676cd4f8` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131090038929231872)
+  - `AssertionError: Missing true conditions: {'WorkloadsReady', 'Ready'}, expected {'WorkloadsReady', 'Ready', 'RouterReady'}, got [{'lastTransitionTime': '2026-12-10T19:27:34Z', 'severity': 'Info', 'stat`
+- **PASS** 2026-12-11T16:31:27+00:00 · build `2131400091796246528` · branch `master` · base `d195676cd4f8` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131400091796246528)
