@@ -1,0 +1,159 @@
+{
+ "note": "real failure messages from the corpus snapshots in local-plans (2026-09-11 and 2026-11-25); each case freezes signature() behavior the clusters earned",
+ "cases": [
+  {
+   "why": "set reprs reorder between runs; sorted before fingerprinting",
+   "same": true,
+   "messages": [
+    "AssertionError: Missing true conditions: {'RouterReady', 'Ready'}, expected {'RouterReady', 'WorkloadsReady', 'Ready'}, got [{'lastTransitionTime': '2026-07-19T20:44:35Z', 'message': 'Managed HTTPRoute references non-existent Gateway openshift-ingress/openshift-ai-inference', 'reason': 'RefsInvalid', 'severity': 'Info', 'status': 'False', 'type': 'HTTPRoutesReady'}, {'lastTransitionTime': '2026-07-19T20:45:00Z', 'severity': 'Info', 'status': 'True', 'type': 'MainWorkloadReady'}, {'lastTransitionTime': '2026-07-19T20:44:35Z', 'severity': 'Info', 'status': 'True', 'type': 'PresetsCombined'}, {'lastTransitionTime': '2026-07-19T20:44:35Z', 'message': 'Managed HTTPRoute references non-existent Gateway openshift-ingress/openshift-ai-inference', 'reason': 'RefsInvalid', 'status': 'False', 'type': 'Ready'}, {'lastTransitionTime': '2026-07-19T20:44:35Z', 'message': 'Managed HTTPRoute references non-existent Gateway openshift-ingress/openshift-ai-inference', 'reason': 'RefsInvalid', 'status': 'False', 'type': 'RouterReady'}, {'lastTransitionTime': '2026-07-19T20:45:00Z', 'status': 'True', 'type': 'WorkloadsReady'}]",
+    "AssertionError: Missing true conditions: {'Ready', 'RouterReady'}, expected {'WorkloadsReady', 'Ready', 'RouterReady'}, got [{'lastTransitionTime': '2026-07-18T21:38:54Z', 'message': 'Managed HTTPRoute references non-existent Gateway openshift-ingress/openshift-ai-inference', 'reason': 'RefsInvalid', 'severity': 'Info', 'status': 'False', 'type': 'HTTPRoutesReady'}, {'lastTransitionTime': '2026-07-18T21:39:22Z', 'severity': 'Info', 'status': 'True', 'type': 'MainWorkloadReady'}, {'lastTransitionTime': '2026-07-18T21:38:54Z', 'severity': 'Info', 'status': 'True', 'type': 'PresetsCombined'}, {'lastTransitionTime': '2026-07-18T21:38:54Z', 'message': 'Managed HTTPRoute references non-existent Gateway openshift-ingress/openshift-ai-inference', 'reason': 'RefsInvalid', 'status': 'False', 'type': 'Ready'}, {'lastTransitionTime': '2026-07-18T21:38:54Z', 'message': 'Managed HTTPRoute references non-existent Gateway openshift-ingress/openshift-ai-inference', 'reason': 'RefsInvalid', 'status': 'False', 'type': 'RouterReady'}, {'lastTransitionTime': '2026-07-18T21:39:22Z', 'status': 'True', 'type': 'WorkloadsReady'}]"
+   ],
+   "expected": [
+    "AssertionError: Missing true conditions: [Ready|RouterReady], expected [Ready|RouterReady|WorkloadsReady], got",
+    "AssertionError: Missing true conditions: [Ready|RouterReady], expected [Ready|RouterReady|WorkloadsReady], got"
+   ]
+  },
+  {
+   "why": "a different missing set is a different cause",
+   "same": false,
+   "messages": [
+    "AssertionError: Missing true conditions: {'RouterReady', 'Ready'}, expected {'RouterReady', 'WorkloadsReady', 'Ready'}, got [{'lastTransitionTime': '2026-07-19T20:44:35Z', 'message': 'Managed HTTPRoute references non-existent Gateway openshift-ingress/openshift-ai-inference', 'reason': 'RefsInvalid', 'severity': 'Info', 'status': 'False', 'type': 'HTTPRoutesReady'}, {'lastTransitionTime': '2026-07-19T20:45:00Z', 'severity': 'Info', 'status': 'True', 'type': 'MainWorkloadReady'}, {'lastTransitionTime': '2026-07-19T20:44:35Z', 'severity': 'Info', 'status': 'True', 'type': 'PresetsCombined'}, {'lastTransitionTime': '2026-07-19T20:44:35Z', 'message': 'Managed HTTPRoute references non-existent Gateway openshift-ingress/openshift-ai-inference', 'reason': 'RefsInvalid', 'status': 'False', 'type': 'Ready'}, {'lastTransitionTime': '2026-07-19T20:44:35Z', 'message': 'Managed HTTPRoute references non-existent Gateway openshift-ingress/openshift-ai-inference', 'reason': 'RefsInvalid', 'status': 'False', 'type': 'RouterReady'}, {'lastTransitionTime': '2026-07-19T20:45:00Z', 'status': 'True', 'type': 'WorkloadsReady'}]",
+    "AssertionError: Missing true conditions: {'Ready', 'WorkloadsReady'}, expected {'RouterReady', 'Ready', 'WorkloadsReady'}, got [{'lastTransitionTime': '2026-07-09T14:15:23Z', 'severity': 'Info', 'status': 'True', 'type': 'HTTPRoutesReady'}, {'lastTransitionTime': '2026-07-09T14:15:23Z', 'severity': 'Info', 'status': 'True', 'type': 'InferencePoolReady'}, {'lastTransitionTime': '2026-07-09T14:15:23Z', 'severity': 'Info', 'status': 'True', 'type': 'PresetsCombined'}, {'lastTransitionTime': '2026-07-09T14:16:05Z', 'message': 'LWS is progressing', 'reason': 'Progressing', 'status': 'False', 'type': 'Ready'}, {'lastTransitionTime': '2026-07-09T14:16:05Z', 'status': 'True', 'type': 'RouterReady'}, {'lastTransitionTime': '2026-07-09T14:16:05Z', 'severity': 'Info', 'status': 'True', 'type': 'SchedulerWorkloadReady'}, {'lastTransitionTime': '2026-07-09T14:15:23Z', 'message': 'LWS is progressing', 'reason': 'Progressing', 'severity': 'Info', 'status': 'False', 'type': 'WorkerWorkloadReady'}, {'lastTransitionTime': '2026-07-09T14:15:23Z', 'message': 'LWS is progressing', 'reason': 'Progressing', 'status': 'False', 'type': 'WorkloadsReady'}]"
+   ],
+   "expected": [
+    "AssertionError: Missing true conditions: [Ready|RouterReady], expected [Ready|RouterReady|WorkloadsReady], got",
+    "AssertionError: Missing true conditions: [Ready|WorkloadsReady], expected [Ready|RouterReady|WorkloadsReady], got"
+   ]
+  },
+  {
+   "why": "kube-apiserver 500s on create cluster across jobs",
+   "same": true,
+   "messages": [
+    "RuntimeError: Exception when calling CustomObjectsApi->create_namespaced_custom_object:                 (500)\nReason: Internal Server Error\nHTTP response headers: HTTPHeaderDict({'Audit-Id': '31725274-5127-46c3-a089-ea0253e1ab07', 'Cache-Control': 'no-cache, private', 'Content-Type': 'application/json', 'Strict-Transport-Security': 'max-age=31536000; includeSubDomains; preload', 'X-Kubernetes-Pf-Flowschema-Uid': '3ae9e395-9fb5-42ce-aab1-5e937d4a8e9a', 'X-Kubernetes-Pf-Prioritylevel-Uid': '6bd9a958-2c21-4443-904a-43c6feddc3ed', 'Date': 'Fri, 06 Nov 2026 15:36:50 GMT', 'Content-Length': '769'})\nHTTP response body: {\"kind\":\"Status\",\"apiVersion\":\"v1\",\"metadata\":{},\"status\":\"Failure\",\"message\":\"Internal error occurred: failed calling webhook \\\"inferenceservice.kserve-webhook-server.defaulter\\\": failed to call webhook: Post \\\"https://kserve-webhook-server-service.kserve.svc:443/mutate-serving-kserve-io-v1beta1-inferenceservice?timeout=10s\\\": no endpoints available for service \\\"kserve-webhook-server-service\\\"\",\"reason\":\"InternalError\",\"details\":{\"causes\":[{\"message\":\"failed calling webhook \\\"inferenceservice.kserve-webhook-server.defaulter\\\": failed to call webhook: Post \\\"https://kserve-webhook-server-service.kserve.svc:443/mutate-serving-kserve-io-v1beta1-inferenceservice?timeout=10s\\\": no endpoints available for service \\\"kserve-webhook-server-service\\\"\"}]},\"code\":500}",
+    "RuntimeError: Exception when calling CustomObjectsApi->create_namespaced_custom_object:                 (500)\nReason: Internal Server Error\nHTTP response headers: HTTPHeaderDict({'Audit-Id': '43f96919-125f-401a-bef6-7c4f1fc93fce', 'Cache-Control': 'no-cache, private', 'Content-Type': 'application/json', 'Strict-Transport-Security': 'max-age=31536000; includeSubDomains; preload', 'X-Kubernetes-Pf-Flowschema-Uid': '3ae9e395-9fb5-42ce-aab1-5e937d4a8e9a', 'X-Kubernetes-Pf-Prioritylevel-Uid': '6bd9a958-2c21-4443-904a-43c6feddc3ed', 'Date': 'Fri, 06 Nov 2026 15:36:08 GMT', 'Content-Length': '767'})\nHTTP response body: {\"kind\":\"Status\",\"apiVersion\":\"v1\",\"metadata\":{},\"status\":\"Failure\",\"message\":\"Internal error occurred: failed calling webhook \\\"inferencegraph.kserve-webhook-server.validator\\\": failed to call webhook: Post \\\"https://kserve-webhook-server-service.kserve.svc:443/validate-serving-kserve-io-v1alpha1-inferencegraph?timeout=10s\\\": no endpoints available for service \\\"kserve-webhook-server-service\\\"\",\"reason\":\"InternalError\",\"details\":{\"causes\":[{\"message\":\"failed calling webhook \\\"inferencegraph.kserve-webhook-server.validator\\\": failed to call webhook: Post \\\"https://kserve-webhook-server-service.kserve.svc:443/validate-serving-kserve-io-v1alpha1-inferencegraph?timeout=10s\\\": no endpoints available for service \\\"kserve-webhook-server-service\\\"\"}]},\"code\":500}"
+   ],
+   "expected": [
+    "RuntimeError: Exception when calling CustomObjectsApi->create_namespaced_custom_object: (500) Reason: Internal Server Error HTTP response headers",
+    "RuntimeError: Exception when calling CustomObjectsApi->create_namespaced_custom_object: (500) Reason: Internal Server Error HTTP response headers"
+   ]
+  },
+  {
+   "why": "same 500, different Audit-Id and header noise",
+   "same": true,
+   "messages": [
+    "kubernetes.client.exceptions.ServiceException: (500)\nReason: Internal Server Error\nHTTP response headers: HTTPHeaderDict({'Audit-Id': '2d3e63ac-e978-4b62-a997-23cdc9f4b487', 'Cache-Control': 'no-cache, private', 'Content-Type': 'application/json', 'Strict-Transport-Security': 'max-age=31536000; includeSubDomains; preload', 'X-Kubernetes-Pf-Flowschema-Uid': '82d31da7-5a10-4e75-8e85-fcfceb8e8900', 'X-Kubernetes-Pf-Prioritylevel-Uid': '85045ef3-4445-4994-8b9f-27cd1777eca8', 'Date': 'Fri, 06 Nov 2026 17:25:38 GMT', 'Content-Length': '767'})\nHTTP response body: {\"kind\":\"Status\",\"apiVersion\":\"v1\",\"metadata\":{},\"status\":\"Failure\",\"message\":\"Internal error occurred: failed calling webhook \\\"inferencegraph.kserve-webhook-server.validator\\\": failed to call webhook: Post \\\"https://kserve-webhook-server-service.kserve.svc:443/validate-serving-kserve-io-v1alpha1-inferencegraph?timeout=10s\\\": no endpoints available for service \\\"kserve-webhook-server-service\\\"\",\"reason\":\"InternalError\",\"details\":{\"causes\":[{\"message\":\"failed calling webhook \\\"inferencegraph.kserve-webhook-server.validator\\\": failed to call webhook: Post \\\"https://kserve-webhook-server-service.kserve.svc:443/validate-serving-kserve-io-v1alpha1-inferencegraph?timeout=10s\\\": no endpoints available for service \\\"kserve-webhook-server-service\\\"\"}]},\"code\":500}",
+    "kubernetes.client.exceptions.ServiceException: (500)\nReason: Internal Server Error\nHTTP response headers: HTTPHeaderDict({'Audit-Id': 'b1fe99be-3af4-430f-8245-31ade97310e6', 'Cache-Control': 'no-cache, private', 'Content-Type': 'application/json', 'Strict-Transport-Security': 'max-age=31536000; includeSubDomains; preload', 'X-Kubernetes-Pf-Flowschema-Uid': '30f0ea62-8094-4ec1-af49-051a5faa383a', 'X-Kubernetes-Pf-Prioritylevel-Uid': 'e82233b8-36be-41dc-8e6f-7087a65ca1f9', 'Date': 'Fri, 06 Nov 2026 17:52:52 GMT', 'Content-Length': '767'})\nHTTP response body: {\"kind\":\"Status\",\"apiVersion\":\"v1\",\"metadata\":{},\"status\":\"Failure\",\"message\":\"Internal error occurred: failed calling webhook \\\"servingruntime.kserve-webhook-server.validator\\\": failed to call webhook: Post \\\"https://kserve-webhook-server-service.kserve.svc:443/validate-serving-kserve-io-v1alpha1-servingruntime?timeout=10s\\\": no endpoints available for service \\\"kserve-webhook-server-service\\\"\",\"reason\":\"InternalError\",\"details\":{\"causes\":[{\"message\":\"failed calling webhook \\\"servingruntime.kserve-webhook-server.validator\\\": failed to call webhook: Post \\\"https://kserve-webhook-server-service.kserve.svc:443/validate-serving-kserve-io-v1alpha1-servingruntime?timeout=10s\\\": no endpoints available for service \\\"kserve-webhook-server-service\\\"\"}]},\"code\":500}"
+   ],
+   "expected": [
+    "kubernetes.client.exceptions.ServiceException: (500) Reason: Internal Server Error HTTP response headers",
+    "kubernetes.client.exceptions.ServiceException: (500) Reason: Internal Server Error HTTP response headers"
+   ]
+  },
+  {
+   "why": "status codes are signal: 404 is not 500",
+   "same": false,
+   "messages": [
+    "kubernetes.client.exceptions.ApiException: (404)\nReason: Not Found\nHTTP response headers: HTTPHeaderDict({'Audit-Id': '65ba4303-8494-4d48-af14-2195928e2100', 'Cache-Control': 'no-cache, private', 'Content-Type': 'text/plain; charset=utf-8', 'Strict-Transport-Security': 'max-age=31536000; includeSubDomains; preload', 'X-Content-Type-Options': 'nosniff', 'X-Kubernetes-Pf-Flowschema-Uid': 'e741f787-ef5c-4c25-87f7-25eeae229aa2', 'X-Kubernetes-Pf-Prioritylevel-Uid': '4545ba29-2044-485d-83f5-3fed39a2a38b', 'Date': 'Fri, 17 Jul 2026 21:01:37 GMT', 'Content-Length': '19'})\nHTTP response body: 404 page not found",
+    "kubernetes.client.exceptions.ApiException: (500)\nReason: Internal Server Error\nHTTP response headers: HTTPHeaderDict({'Audit-Id': 'e90e09c1-409c-4604-8ec8-7f908fdc3c55', 'Cache-Control': 'no-cache, private', 'Content-Type': 'application/json', 'Strict-Transport-Security': 'max-age=31536000; includeSubDomains; preload', 'X-Kubernetes-Pf-Flowschema-Uid': 'b6e7e5cb-b0a9-4076-b56a-543584543abc', 'X-Kubernetes-Pf-Prioritylevel-Uid': '3b71da90-7667-4139-8539-53e6b1e332ef', 'Date': 'Fri, 24 Jul 2026 00:35:42 GMT', 'Content-Length': '833'})\nHTTP response body: {\"kind\":\"Status\",\"apiVersion\":\"v1\",\"metadata\":{},\"status\":\"Failure\",\"message\":\"Internal error occurred: failed calling webhook \\\"llminferenceserviceconfig.kserve-webhook-server.v1alpha1.validator\\\": failed to call webhook: Post \\\"https://llmisvc-webhook-server-service.kserve.svc:443/validate-serving-kserve-io-v1alpha1-llminferenceserviceconfig?timeout=10s\\\": no endpoints available for service \\\"llmisvc-webhook-server-service\\\"\",\"reason\":\"InternalError\",\"details\":{\"causes\":[{\"message\":\"failed calling webhook \\\"llminferenceserviceconfig.kserve-webhook-server.v1alpha1.validator\\\": failed to call webhook: Post \\\"https://llmisvc-webhook-server-service.kserve.svc:443/validate-serving-kserve-io-v1alpha1-llminferenceserviceconfig?timeout=10s\\\": no endpoints available for service \\\"llmisvc-webhook-server-service\\\"\"}]},\"code\":500}"
+   ],
+   "expected": [
+    "kubernetes.client.exceptions.ApiException: (404) Reason: Not Found HTTP response headers",
+    "kubernetes.client.exceptions.ApiException: (500) Reason: Internal Server Error HTTP response headers"
+   ]
+  },
+  {
+   "why": "one 503 wall behind two generated route hosts",
+   "same": true,
+   "messages": [
+    "httpx.HTTPStatusError: , '503 Service Unavailable' for url 'https://sequence-graph-2ddda-route-e2e-gw4-dac3150baf.apps.39479a7bb7cbcbbf6007.openshift-ci-aws.rhaiseng.com'",
+    "httpx.HTTPStatusError: , '503 Service Unavailable' for url 'https://sequence-graph-7a107-route-e2e-gw0-1db0f37ee7.apps.9d860b29fe190d8478ee.openshift-ci-aws.rhaiseng.com'"
+   ],
+   "expected": [
+    "httpx.HTTPStatusError: , '503 Service Unavailable' for url 'https://<host>'",
+    "httpx.HTTPStatusError: , '503 Service Unavailable' for url 'https://<host>'"
+   ]
+  },
+  {
+   "why": "the URL path keeps different targets apart",
+   "same": false,
+   "messages": [
+    "httpx.HTTPStatusError: , '503 Service Unavailable' for url 'https://sequence-graph-2ddda-route-e2e-gw4-dac3150baf.apps.39479a7bb7cbcbbf6007.openshift-ci-aws.rhaiseng.com'",
+    "httpx.HTTPStatusError: , '503 Service Unavailable' for url 'https://isvc-logger-kserve-ci-e2e-test.apps.3949245586afe1682e3b.openshift-ci-aws.rhaiseng.com/v1/models/isvc-logger:predict'"
+   ],
+   "expected": [
+    "httpx.HTTPStatusError: , '503 Service Unavailable' for url 'https://<host>'",
+    "httpx.HTTPStatusError: , '503 Service Unavailable' for url 'https://<host>/v1/models/isvc-logger:predict'"
+   ]
+  },
+  {
+   "why": "ELB hostnames including region are per-cluster noise",
+   "same": true,
+   "messages": [
+    "requests.exceptions.ConnectionError: HTTPConnectionPool(host='ab819ed7c8ba347b4bdbb171b3b4e03a-1002325950.us-east-1.elb.amazonaws.com', port=80): Max retries exceeded with url: /e2e-test-model-based-routing-only-f772d59b/model-routing-only-7aad4d71/v1/completions (Caused by NameResolutionError(\"HTTPConnection(host='ab819ed7c8ba347b4bdbb171b3b4e03a-1002325950.us-east-1.elb.amazonaws.com', port=80): Failed to resolve 'ab819ed7c8ba347b4bdbb171b3b4e03a-1002325950.us-east-1.elb.amazonaws.com' ([Errno -2] Name or service not known)\"))",
+    "requests.exceptions.ConnectionError: HTTPConnectionPool(host='a68fcfc00ecb44631a8524ad08e960e6-2022215001.us-west-2.elb.amazonaws.com', port=80): Max retries exceeded with url: /e2e-test-model-based-routing-only-f772d59b/model-routing-only-7aad4d71/v1/completions (Caused by NameResolutionError(\"HTTPConnection(host='a68fcfc00ecb44631a8524ad08e960e6-2022215001.us-west-2.elb.amazonaws.com', port=80): Failed to resolve 'a68fcfc00ecb44631a8524ad08e960e6-2022215001.us-west-2.elb.amazonaws.com' ([Errno -2] Name or service not known)\"))"
+   ],
+   "expected": [
+    "requests.exceptions.ConnectionError: HTTPConnectionPool(host='<host>', port=<n>): Max retries exceeded with url: /e2e-test-model-based-routing-only-<id>/model-routing-only-<id>/v1/completions (Caused by NameResolutionErr\u2026",
+    "requests.exceptions.ConnectionError: HTTPConnectionPool(host='<host>', port=<n>): Max retries exceeded with url: /e2e-test-model-based-routing-only-<id>/model-routing-only-<id>/v1/completions (Caused by NameResolutionErr\u2026"
+   ]
+  },
+  {
+   "why": "the wrapped cause type is kept, its payload dropped",
+   "same": false,
+   "messages": [
+    "AssertionError: \u274c Failed to call model: HTTPConnectionPool(host='ada447e747cb7479abb21b6f75b8f9f6-1423083840.us-east-1.elb.amazonaws.com', port=80): Max retries exceeded with url: /kserve-ci-e2e-test/llmisvc-model-fb-opt-125m-route-87882a8e/v1/completions (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
+    "AssertionError: \u274c Failed to call model: HTTPConnectionPool(host='a5d839586d1a141b9a69b6aa699097ba-495403843.us-east-1.elb.amazonaws.com', port=80): Max retries exceeded with url: /kserve-ci-e2e-test/llmisvc-model-fb-opt-125m-route-dc21cb14/v1/completions (Caused by ReadTimeoutError(\"HTTPConnectionPool(host='a5d839586d1a141b9a69b6aa699097ba-495403843.us-east-1.elb.amazonaws.com', port=80): Read timed out. (read timeout=60)\"))"
+   ],
+   "expected": [
+    "AssertionError: \u274c Failed to call model: HTTPConnectionPool(host='<host>', port=<n>): Max retries exceeded with url: /kserve-ci-e2e-test/llmisvc-model-fb-opt-125m-route-<id>/v1/completions (Caused by ProtocolError)",
+    "AssertionError: \u274c Failed to call model: HTTPConnectionPool(host='<host>', port=<n>): Max retries exceeded with url: /kserve-ci-e2e-test/llmisvc-model-fb-opt-125m-route-<id>/v1/completions (Caused by ReadTimeoutError)"
+   ]
+  },
+  {
+   "why": "the status-code set survives the metrics-block cut",
+   "same": false,
+   "messages": [
+    "AssertionError: force-stop route owner: traffic should shift to v2: error rate 3.3% exceeds 0.0%\nSlice: 30 requests over 14.5s (2.1 req/s)\n  Successes: 29 (96.7%)\n  Errors:    1 (3.3%)\n  Status codes: {200: 29, 500: 1}\n  Latency p50: 0.011s, p95: 0.211s, p99: 0.213s\n  Error samples:\n    [500] +10.5s pod=- lat=0.213s: Internal Server Error.",
+    "AssertionError: force-stop route owner: traffic should shift to v2: error rate 6.7% exceeds 0.0%\nSlice: 30 requests over 14.5s (2.1 req/s)\n  Successes: 28 (93.3%)\n  Errors:    2 (6.7%)\n  Status codes: {200: 28, 404: 2}\n  Latency p50: 0.034s, p95: 0.176s, p99: 0.186s"
+   ],
+   "expected": [
+    "AssertionError: force-stop route owner: traffic should shift to v2: error rate <pct> exceeds <pct> Status codes: {200: <n>, 500: <n>}",
+    "AssertionError: force-stop route owner: traffic should shift to v2: error rate <pct> exceeds <pct> Status codes: {200: <n>, 404: <n>}"
+   ]
+  },
+  {
+   "why": "rates, counts and latencies are data, not cause",
+   "same": true,
+   "messages": [
+    "AssertionError: force-stop route owner: traffic should shift to v2: error rate 3.3% exceeds 0.0%\nSlice: 30 requests over 14.5s (2.1 req/s)\n  Successes: 29 (96.7%)\n  Errors:    1 (3.3%)\n  Status codes: {200: 29, 500: 1}\n  Latency p50: 0.011s, p95: 0.211s, p99: 0.213s\n  Error samples:\n    [500] +10.5s pod=- lat=0.213s: Internal Server Error.",
+    "AssertionError: force-stop route owner: traffic should shift to v2: error rate 3.3% exceeds 0.0%\nSlice: 30 requests over 14.5s (2.1 req/s)\n  Successes: 29 (96.7%)\n  Errors:    1 (3.3%)\n  Status codes: {200: 29, 500: 1}\n  Latency p50: 0.018s, p95: 0.252s, p99: 0.252s\n  Error samples:\n    [500] +0.5s pod=- lat=0.252s: Internal Server Error."
+   ],
+   "expected": [
+    "AssertionError: force-stop route owner: traffic should shift to v2: error rate <pct> exceeds <pct> Status codes: {200: <n>, 500: <n>}",
+    "AssertionError: force-stop route owner: traffic should shift to v2: error rate <pct> exceeds <pct> Status codes: {200: <n>, 500: <n>}"
+   ]
+  },
+  {
+   "why": "generated name suffixes collapse; the dump tail is cut",
+   "same": true,
+   "messages": [
+    "RuntimeError: Timeout to start the InferenceService success-200-isvc-36d89.                                The InferenceService is as following: {'apiVersion': 'serving.kserve.io/v1beta1', 'kind': 'InferenceService', 'metadata': {'annotations': {'serving.kserve.io/deploymentMode': 'Standard'}, 'creationTimestamp': '2026-09-04T03:13:50Z', 'finalizers': ['odh.inferenceservice.finalizers', 'inferenceservice.finalizers'], 'generation': 1, 'managedFields': [{'apiVersion': 'serving.kserve.io/v1beta1', 'fieldsType': 'FieldsV1', 'fieldsV1': {'f:spec': {'.': {}, 'f:predictor': {'.': {}, 'f:containers': {}}}}, 'manager': 'OpenAPI-Generator', 'operation': 'Update', 'time': '2026-09-04T03:13:50Z'}, {'apiVersion': 'serving.kserve.io/v1beta1', 'fieldsType': 'FieldsV1', 'fieldsV1': {'f:metadata': {'f:finalizers': {'.': {}, 'v:\"inferenceservice.finalizers\"': {}, 'v:\"odh.inferenceservice.finalizers\"': {}}}}, 'manager': 'manager', 'operation': 'Update', 'time': '2026-09-04T03:13:51Z'}, {'apiVersion': 'serving.kserve.io/v1beta1', 'fieldsType': 'FieldsV1', 'fieldsV1': {'f:status': {'.': {}, 'f:address': {'.': {}, 'f:url': {}}, 'f:components': {'.': {}, 'f:predictor': {}}, 'f:conditions': {}, 'f:deploymentMode': {}, 'f:modelStatus': {'.': {}, 'f:copies': {'.': {}, 'f:failedCopies': {}}, 'f:states': {'.': {}, 'f:activeModelState': {}, 'f:targetModelState': {}}, 'f:transitionStatus': {}}, 'f:observedGeneration': {}, 'f:url': {}}}, 'manager': 'manager', 'operation': 'Update', 'subresource': 'status', 'time': '2026-09-04T03:13:52Z'}], 'name': 'success-200-isvc-36d89', 'namespace': 'kserve-ci-e2e-test', 'resourceVersion': '14980', 'uid': '2f2f0e4c-399a-4f17-a01d-627cc0846ee0'}, 'spec': {'predictor': {'automountServiceAccountToken': False, 'containers': [{'args': ['--model_name', 'success-200-isvc-36d89'], 'image': 'registry.build12.ci.openshift.org/ci-op-04vdj1x0/pipeline@sha256:3961cecd686dcdb0d319c5602619992ae70cffa1e3094900784afab363dfefbe', 'name': 'kserve-container', 'resources': {'limits': {'cpu': '100m', 'memory': '1Gi'}, 'requests': {'cpu': '50m', 'memory': '128Mi'}}}]}}, 'status': {'address': {'url': 'http://success-200-isvc-36d89-predictor.kserve-ci-e2e-test.svc.cluster.local'}, 'components': {'predictor': {}}, 'conditions': [{'lastTransitionTime': '2026-09-04T03:13:51Z', 'status': 'True', 'type': 'IngressReady'}, {'lastTransitionTime': '2026-09-04T03:13:52Z', 'message': 'Deployment does not have minimum availability.', 'reason': 'MinimumReplicasUnavailable', 'status': 'False', 'type': 'PredictorReady'}, {'lastTransitionTime': '2026-09-04T03:13:52Z', 'message': 'Deployment does not have minimum availability.', 'reason': 'MinimumReplicasUnavailable', 'status': 'False', 'type': 'Ready'}, {'lastTransitionTime': '2026-09-04T03:13:51Z', 'severity': 'Info', 'status': 'False', 'type': 'Stopped'}], 'deploymentMode': 'Standard', 'modelStatus': {'copies': {'failedCopies': 0}, 'states': {'activeModelState': '', 'targetModelState': 'Pending'}, 'transitionStatus': 'InProgress'}, 'observedGeneration': 1, 'url': 'http://success-200-isvc-36d89-predictor.kserve-ci-e2e-test.svc.cluster.local'}}",
+    "RuntimeError: Timeout to start the InferenceService success-200-isvc-901ff.                                The InferenceService is as following: {'apiVersion': 'serving.kserve.io/v1beta1', 'kind': 'InferenceService', 'metadata': {'annotations': {'serving.kserve.io/deploymentMode': 'Standard'}, 'creationTimestamp': '2026-09-04T03:23:51Z', 'finalizers': ['odh.inferenceservice.finalizers', 'inferenceservice.finalizers'], 'generation': 1, 'managedFields': [{'apiVersion': 'serving.kserve.io/v1beta1', 'fieldsType': 'FieldsV1', 'fieldsV1': {'f:spec': {'.': {}, 'f:predictor': {'.': {}, 'f:containers': {}}}}, 'manager': 'OpenAPI-Generator', 'operation': 'Update', 'time': '2026-09-04T03:23:51Z'}, {'apiVersion': 'serving.kserve.io/v1beta1', 'fieldsType': 'FieldsV1', 'fieldsV1': {'f:metadata': {'f:finalizers': {'.': {}, 'v:\"inferenceservice.finalizers\"': {}, 'v:\"odh.inferenceservice.finalizers\"': {}}}}, 'manager': 'manager', 'operation': 'Update', 'time': '2026-09-04T03:23:52Z'}, {'apiVersion': 'serving.kserve.io/v1beta1', 'fieldsType': 'FieldsV1', 'fieldsV1': {'f:status': {'.': {}, 'f:address': {'.': {}, 'f:url': {}}, 'f:components': {'.': {}, 'f:predictor': {}}, 'f:conditions': {}, 'f:deploymentMode': {}, 'f:modelStatus': {'.': {}, 'f:copies': {'.': {}, 'f:failedCopies': {}}, 'f:states': {'.': {}, 'f:activeModelState': {}, 'f:targetModelState': {}}, 'f:transitionStatus': {}}, 'f:observedGeneration': {}, 'f:url': {}}}, 'manager': 'manager', 'operation': 'Update', 'subresource': 'status', 'time': '2026-09-04T03:23:53Z'}], 'name': 'success-200-isvc-901ff', 'namespace': 'kserve-ci-e2e-test', 'resourceVersion': '20850', 'uid': '4de1407b-1f8d-4e87-b958-4d8820de5bd3'}, 'spec': {'predictor': {'automountServiceAccountToken': False, 'containers': [{'args': ['--model_name', 'success-200-isvc-901ff'], 'image': 'registry.build12.ci.openshift.org/ci-op-04vdj1x0/pipeline@sha256:3961cecd686dcdb0d319c5602619992ae70cffa1e3094900784afab363dfefbe', 'name': 'kserve-container', 'resources': {'limits': {'cpu': '100m', 'memory': '1Gi'}, 'requests': {'cpu': '50m', 'memory': '128Mi'}}}]}}, 'status': {'address': {'url': 'http://success-200-isvc-901ff-predictor.kserve-ci-e2e-test.svc.cluster.local'}, 'components': {'predictor': {}}, 'conditions': [{'lastTransitionTime': '2026-09-04T03:23:52Z', 'status': 'True', 'type': 'IngressReady'}, {'lastTransitionTime': '2026-09-04T03:23:53Z', 'message': 'Deployment does not have minimum availability.', 'reason': 'MinimumReplicasUnavailable', 'status': 'False', 'type': 'PredictorReady'}, {'lastTransitionTime': '2026-09-04T03:23:53Z', 'message': 'Deployment does not have minimum availability.', 'reason': 'MinimumReplicasUnavailable', 'status': 'False', 'type': 'Ready'}, {'lastTransitionTime': '2026-09-04T03:23:52Z', 'severity': 'Info', 'status': 'False', 'type': 'Stopped'}], 'deploymentMode': 'Standard', 'modelStatus': {'copies': {'failedCopies': 0}, 'states': {'activeModelState': '', 'targetModelState': 'Pending'}, 'transitionStatus': 'InProgress'}, 'observedGeneration': 1, 'url': 'http://success-200-isvc-901ff-predictor.kserve-ci-e2e-test.svc.cluster.local'}}"
+   ],
+   "expected": [
+    "RuntimeError: Timeout to start the InferenceService success-200-isvc-<id>. The InferenceService is as following",
+    "RuntimeError: Timeout to start the InferenceService success-200-isvc-<id>. The InferenceService is as following"
+   ]
+  },
+  {
+   "why": "line and column numbers are data",
+   "same": true,
+   "messages": [
+    "json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   ],
+   "expected": [
+    "json.decoder.JSONDecodeError: Expecting value: line <n> column <n> (char <n>)"
+   ]
+  }
+ ]
+}

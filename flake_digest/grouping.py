@@ -1,6 +1,6 @@
 """Incident grouping: a render-time view over occurrences, never a mutation.
 
-Stage 1 is structural only. Two rules:
+Stage 1 is structural. Two rules:
 
 - Parametrization collapse: occurrences from the same test function
   (nodeid minus the [param] suffix), same job, sharing the same fail/pass
@@ -13,17 +13,30 @@ Stage 1 is structural only. Two rules:
   deliberately NOT done here: without message evidence, two functions
   failing in one build might be one cause or two flakes co-occurring,
   and a false merge hides a real distinct problem while a false split is
-  only cosmetic. Stage 2's fingerprints earn those merges with evidence.
+  only cosmetic.
+
+Stage 2 is one more rule, running strictly over what structure left
+behind: occurrences whose normalized failure message (signature.py, the
+corpus-reviewed normalizer) matches across DIFFERENT records are one
+recurring cause. The rules compose by precedence, which is also the
+disagree story: an occurrence a structural rule claimed never reaches
+the fingerprint pass, so same-builds evidence always beats same-message
+evidence, and a structural incident whose members carry different
+signatures simply lists them. A signature shared only within one record
+adds nothing the record's own row doesn't say, so it never forms an
+incident. Cause incidents are keyed by the signature itself: content-
+derived identity, stable across renders, no ordinals to reshuffle.
 
 Near-miss declines get logged: same PR and reason but outside the
 window, or same window and reason but different PRs. Those logs are the
-corpus for judging the window tuning and for what stage 2 has waiting.
+corpus for judging the window tuning.
 
 Nothing here reads or writes state beyond occurrences; a grouping bug is
 fixed by re-rendering.
 """
 from flake_digest.gcs_source import build_id_unix_ms
 from flake_digest.model import JOB_LEVEL_NODEID
+from flake_digest.signature import signature
 
 WAVE_WINDOW_SECONDS = 120
 
@@ -33,7 +46,7 @@ def base_function(nodeid: str) -> str:
 
 
 def pr_from_url(url: str) -> int | None:
-    # .../pr-logs/pull/<repo_slug>/<pr>/... — internal grouping key only,
+    # .../pr-logs/pull/<repo_slug>/<pr>/...; internal grouping key only,
     # never rendered anywhere
     parts = url.split("/")
     try:
@@ -123,10 +136,40 @@ def compute_incidents(state: dict, log=lambda msg: None):
                     and abs(ca[0][0] - cb[0][0]) <= WAVE_WINDOW_SECONDS):
                 log(f"wave near-miss: fail groups from two different PRs "
                     f"share reason ({reason_a}) inside one window; not "
-                    f"merged (cross-PR needs stage-2 evidence)")
+                    f"merged by the wave rule (fingerprints may merge "
+                    f"them on message evidence)")
+
+    # rule 3 (stage 2): fingerprint collapse over the leftovers. Only
+    # across records; one test repeating one message is already its
+    # row's story, while the same message surfacing from different
+    # tests, jobs or PRs is the connection structure can't see.
+    by_sig = {}
+    for it in test_items + job_items:
+        if id(it) in used:
+            continue
+        msg = it["occ"]["fail"].get("failure_message")
+        if not msg:
+            continue
+        by_sig.setdefault(signature(msg), []).append(it)
+    for sig, members in sorted(by_sig.items()):
+        if len({m["key"] for m in members}) < 2:
+            continue
+        jobs = sorted({m["rec"]["job"] for m in members})
+        inc = _incident(kind="cause", label=_sig_excerpt(sig, 60),
+                        jobs=jobs, members=members)
+        inc["signature"] = sig
+        incidents.append(inc)
+        used.update(id(m) for m in members)
 
     singletons = [it for it in test_items + job_items if id(it) not in used]
     return incidents, singletons
+
+
+def _sig_excerpt(sig: str, limit: int) -> str:
+    """A signature shortened for a label; backticks swapped out so the
+    rendered code span can't be broken from inside."""
+    short = sig.replace("`", "'")
+    return short if len(short) <= limit else short[:limit].rstrip() + "…"
 
 
 def _incident(*, kind, label, jobs, members, sha=None, reason=None):
@@ -145,4 +188,10 @@ def _incident(*, kind, label, jobs, members, sha=None, reason=None):
         "last_seen": times[-1] if times else None,
         "sha": sha,
         "reason": reason,
+        # when a structural incident's members disagree on message
+        # evidence, the structural group still wins; the signatures ride
+        # along so the disagreement is visible instead of hidden
+        "signatures": sorted({
+            signature(o["fail"]["failure_message"]) for o in occs
+            if o["fail"].get("failure_message")}),
     }

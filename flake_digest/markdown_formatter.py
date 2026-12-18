@@ -18,6 +18,7 @@ from flake_digest.model import JOB_LEVEL_NODEID
 
 TOP_TEST_ROWS = 20
 WAVE_DISPLAY_CAP = 6
+CAUSE_DISPLAY_CAP = 6
 
 # GitHub fires an unretractable cross-ref notification onto a PR the
 # moment "#123" or a .../pull/123 link renders anywhere. Prow links are
@@ -204,9 +205,12 @@ def render_issue_body(state: dict, cfg: dict, now_iso: str,
             counts = f"suspected {inc['suspected']}"
             if inc["confirmed"]:
                 counts = f"confirmed {inc['confirmed']} · " + counts
+            sigs = inc.get("signatures") or []
+            sig_note = (f" · {len(sigs)} distinct signatures inside"
+                        if len(sigs) > 1 else "")
             out.append(f"- **{inc['label']}**: {links} · {counts} · "
                        f"{_short_ts(inc['first_seen'])} to "
-                       f"{_short_ts(inc['last_seen'])}")
+                       f"{_short_ts(inc['last_seen'])}{sig_note}")
         if len(waves) > WAVE_DISPLAY_CAP:
             # waves have no pages of their own; the pointer has to name
             # where their evidence really lives or the line dangles
@@ -214,6 +218,34 @@ def render_issue_body(state: dict, cfg: dict, now_iso: str,
                     "the window not listed; every member occurrence is on "
                     "its job-level page under `reports/`, and the full "
                     "history is in `flake_digest/state/flakes_state.json`._"]
+
+    causes = sorted((i for i in incidents if i["kind"] == "cause"),
+                    key=lambda i: (-(i["confirmed"] + i["suspected"]),
+                                   i["label"]))
+    if causes:
+        out += ["", "### Shared failure signatures (cross-test causes)", "",
+                "_The same normalized failure message surfacing from "
+                "different tests, jobs or PRs; structural grouping above "
+                "can't see these connections. One row is one recurring "
+                "cause, and its span can cover the whole window. "
+                "Signatures come from `flake_digest/signature.py`._",
+                ""]
+        for inc in causes[:CAUSE_DISPLAY_CAP]:
+            links = ", ".join(
+                f"[{_record_name(state['flakes'][k])}]"
+                f"({reports_base}{report_filename(state['flakes'][k])})"
+                for k in inc["record_keys"])
+            counts = f"suspected {inc['suspected']}"
+            if inc["confirmed"]:
+                counts = f"confirmed {inc['confirmed']} · " + counts
+            out.append(f"- `{inc['label']}` · {len(inc['record_keys'])} "
+                       f"records: {links} · {counts} · "
+                       f"{_short_ts(inc['first_seen'])} to "
+                       f"{_short_ts(inc['last_seen'])}")
+        if len(causes) > CAUSE_DISPLAY_CAP:
+            out += ["", f"_{len(causes) - CAUSE_DISPLAY_CAP} more shared "
+                    "signature(s) below the cut; the raw messages are on "
+                    "each record's page under `reports/`._"]
 
     out += [
         "",
@@ -293,6 +325,14 @@ def _fmt_trend(delta_s: float | None) -> str:
         return "n/a"
     m = round(delta_s / 60)
     return f"{m:+d}m"
+
+
+def _record_name(rec: dict) -> str:
+    """A record's name as markdown link text: no brackets, so a
+    parametrized nodeid can't terminate the link early."""
+    if rec["nodeid"] == JOB_LEVEL_NODEID:
+        return f"{rec['job']} job-level"
+    return rec["nodeid"].split("[", 1)[0].rsplit("/", 1)[-1]
 
 
 def _display_nodeid(nodeid: str, limit: int = 70) -> str:

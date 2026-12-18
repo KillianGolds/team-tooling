@@ -1,5 +1,6 @@
-"""Stage-1 grouping: parametrization collapse, the job-level wave rule
-with near-miss decline logging, truncation, and the page-churn invariant."""
+"""Grouping: stage 1's parametrization collapse and job-level wave rule
+(with near-miss decline logging), stage 2's fingerprint collapse over
+the structural leftovers, truncation, and the page-churn invariant."""
 import copy
 
 from flake_digest import store
@@ -31,14 +32,14 @@ def _url(pr, job, bid):
 
 
 def _occ(pr, job, fail_bid, pass_bid, classification="confirmed",
-         tag="same_base", reason=None):
+         tag="same_base", reason=None, message="AssertionError: boom"):
     return {
         "sha": SHA, "classification": classification, "tag": tag,
         "fail": {"build_id": fail_bid, "url": _url(pr, job, fail_bid),
                  "timestamp": "2026-07-24T00:58:13+00:00", "outcome": "fail",
                  "branch": "master", "job_name": f"pull-ci-x-master-{job}",
                  "base_sha": BASE, "no_results_reason": reason,
-                 "failure_message": "AssertionError: boom"},
+                 "failure_message": message},
         "pass": {"build_id": pass_bid, "url": _url(pr, job, pass_bid),
                  "timestamp": "2026-07-23T21:10:26+00:00", "outcome": "pass",
                  "branch": "master", "job_name": f"pull-ci-x-master-{job}",
@@ -96,10 +97,14 @@ def test_different_function_sharing_the_pair_stays_separate():
 
 
 def test_same_function_different_pair_does_not_group():
+    # distinct messages on purpose: this test is about rule 1 declining
+    # across build pairs, not about what fingerprints may merge later
     a = _rec("llmisvc/test_llm.py::test_svc[x]", "e2e-llm-inference-service",
-             [_occ(1730, "e2e-llm-inference-service", _bid(0), _bid(3600))])
+             [_occ(1730, "e2e-llm-inference-service", _bid(0), _bid(3600),
+                   message="AssertionError: boom one")])
     b = _rec("llmisvc/test_llm.py::test_svc[y]", "e2e-llm-inference-service",
-             [_occ(1730, "e2e-llm-inference-service", _bid(7200), _bid(9000))])
+             [_occ(1730, "e2e-llm-inference-service", _bid(7200), _bid(9000),
+                   message="ValueError: boom two")])
     incidents, singletons = compute_incidents(_state(a, b))
     assert incidents == [] and len(singletons) == 2
 
@@ -150,6 +155,10 @@ def test_same_pr_and_reason_outside_window_declines_and_logs():
 def test_different_reason_never_waves_together():
     a = _wave_recs(1684, ["e2e-graph"], reason="setup_failure")[0]
     b = _wave_recs(1684, ["e2e-predictor"], t0=0.5, reason="timeout")[0]
+    # different reasons come with different messages in practice; shared
+    # ones would be fingerprint territory, which isn't this test's claim
+    a["occurrences"][0]["fail"]["failure_message"] = "failed step: one"
+    b["occurrences"][0]["fail"]["failure_message"] = "failed step: two"
     incidents, _ = compute_incidents(_state(a, b))
     assert incidents == []
 
@@ -236,3 +245,156 @@ def test_denominator_only_change_produces_zero_page_diffs():
     state_b["processed_builds"][f"midstream:{REPO}:e2e-graph:{_bid(3600)}"] = {
         "run": True, "discarded": False, "result": "SUCCESS"}
     assert build_pages(state_a) == build_pages(state_b)
+
+# --- rule 3: fingerprint collapse (stage 2) ---
+
+# raw messages that differ only in a generated suffix: the normalizer
+# maps both to one signature, which is the whole point
+MSG_A = "RuntimeError: Timeout to start the InferenceService success-200-isvc-36d89."
+MSG_B = "RuntimeError: Timeout to start the InferenceService success-200-isvc-901ff."
+
+
+def test_same_signature_across_records_is_one_cause_incident():
+    # the kube-apiserver shape: different functions, no shared build
+    # pair, one underlying message
+    a = _rec("predictor/test_a.py::test_one", "e2e-predictor",
+             [_occ(1730, "e2e-predictor", _bid(0), _bid(3600),
+                   message=MSG_A)])
+    b = _rec("graph/test_b.py::test_two", "e2e-graph",
+             [_occ(1731, "e2e-graph", _bid(7200), _bid(9000),
+                   classification="suspected", tag="base_moved",
+                   message=MSG_B)])
+    incidents, singletons = compute_incidents(_state(a, b))
+    assert len(incidents) == 1 and singletons == []
+    inc = incidents[0]
+    assert inc["kind"] == "cause"
+    assert inc["signature"] == ("RuntimeError: Timeout to start the "
+                                "InferenceService success-200-isvc-<id>.")
+    assert inc["jobs"] == ["e2e-graph", "e2e-predictor"]
+    assert len(inc["record_keys"]) == 2
+    assert inc["confirmed"] == 1 and inc["suspected"] == 1  # never summed
+
+
+def test_one_record_repeating_a_message_is_not_an_incident():
+    rec = _rec("predictor/test_a.py::test_one", "e2e-predictor",
+               [_occ(1730, "e2e-predictor", _bid(0), _bid(3600),
+                     message=MSG_A),
+                _occ(1730, "e2e-predictor", _bid(7200), _bid(9000),
+                     message=MSG_B)])
+    incidents, singletons = compute_incidents(_state(rec))
+    assert incidents == [] and len(singletons) == 2
+
+
+def test_structural_group_wins_and_lists_disagreeing_signatures():
+    pair = (_bid(0), _bid(3600))
+    a = _rec("llmisvc/test_llm.py::test_svc[x]", "e2e-llm-inference-service",
+             [_occ(1730, "e2e-llm-inference-service", *pair,
+                   message="AssertionError: boom one")])
+    b = _rec("llmisvc/test_llm.py::test_svc[y]", "e2e-llm-inference-service",
+             [_occ(1730, "e2e-llm-inference-service", *pair,
+                   message="ValueError: boom two")])
+    incidents, singletons = compute_incidents(_state(a, b))
+    assert len(incidents) == 1 and singletons == []
+    assert incidents[0]["kind"] == "params"
+    assert incidents[0]["signatures"] == ["AssertionError: boom one",
+                                          "ValueError: boom two"]
+
+
+def test_missing_message_never_fingerprints():
+    a = _rec("predictor/test_a.py::test_one", "e2e-predictor",
+             [_occ(1730, "e2e-predictor", _bid(0), _bid(3600),
+                   message=None)])
+    b = _rec("graph/test_b.py::test_two", "e2e-graph",
+             [_occ(1731, "e2e-graph", _bid(7200), _bid(9000),
+                   message=None)])
+    incidents, singletons = compute_incidents(_state(a, b))
+    assert incidents == [] and len(singletons) == 2
+
+
+def test_cause_identity_is_stable_across_renders():
+    a = _rec("predictor/test_a.py::test_one", "e2e-predictor",
+             [_occ(1730, "e2e-predictor", _bid(0), _bid(3600),
+                   message=MSG_A)])
+    b = _rec("graph/test_b.py::test_two", "e2e-graph",
+             [_occ(1731, "e2e-graph", _bid(7200), _bid(9000),
+                   message=MSG_B)])
+    state = _state(a, b)
+    first = compute_incidents(state)
+    second = compute_incidents(state)
+    assert first == second
+
+
+def test_every_occurrence_lands_in_exactly_one_bucket():
+    pair = (_bid(0), _bid(3600))
+    params = [
+        _rec("llmisvc/test_llm.py::test_svc[x]", "e2e-llm-inference-service",
+             [_occ(1730, "e2e-llm-inference-service", *pair,
+                   message="AssertionError: alpha")]),
+        _rec("llmisvc/test_llm.py::test_svc[y]", "e2e-llm-inference-service",
+             [_occ(1730, "e2e-llm-inference-service", *pair,
+                   message="AssertionError: alpha")]),
+    ]
+    wave = _wave_recs(1684, ["e2e-graph", "e2e-predictor"], t0=20000)
+    cause = [
+        _rec("predictor/test_c.py::test_three", "e2e-predictor",
+             [_occ(1732, "e2e-predictor", _bid(40000), _bid(43600),
+                   message=MSG_A)]),
+        _rec("raw/test_d.py::test_four", "e2e-raw",
+             [_occ(1733, "e2e-raw", _bid(50000), _bid(53600),
+                   message=MSG_B)]),
+    ]
+    loner = _rec("graph/test_e.py::test_five", "e2e-graph",
+                 [_occ(1734, "e2e-graph", _bid(60000), _bid(63600),
+                       message="KeyError: only here")])
+    state = _state(*params, *wave, *cause, loner)
+    total = sum(len(r["occurrences"]) for r in state["flakes"].values())
+    incidents, singletons = compute_incidents(state)
+    grouped = sum(i["confirmed"] + i["suspected"] for i in incidents)
+    assert grouped + len(singletons) == total == 7
+    assert sorted(i["kind"] for i in incidents) == ["cause", "params", "wave"]
+
+
+def test_cause_section_renders_rows_and_stays_render_safe():
+    a = _rec("predictor/test_a.py::test_one", "e2e-predictor",
+             [_occ(1730, "e2e-predictor", _bid(0), _bid(3600),
+                   message=MSG_A)])
+    b = _rec("graph/test_b.py::test_two", "e2e-graph",
+             [_occ(1731, "e2e-graph", _bid(7200), _bid(9000),
+                   classification="suspected", tag="base_moved",
+                   message=MSG_B)])
+    body = render_issue_body(_state(a, b), CFG, "now")
+    ensure_render_safe(body, "test body")
+    assert "### Shared failure signatures" in body
+    assert "`RuntimeError: Timeout to start the InferenceService" in body
+    assert "[test_a.py::test_one]" in body and "[test_b.py::test_two]" in body
+    assert "confirmed 1 · suspected 1" in body
+
+
+def test_no_causes_means_no_cause_section():
+    a = _rec("predictor/test_a.py::test_one", "e2e-predictor",
+             [_occ(1730, "e2e-predictor", _bid(0), _bid(3600))])
+    body = render_issue_body(_state(a), CFG, "now")
+    assert "Shared failure signatures" not in body
+
+
+def test_wave_row_notes_disagreeing_signatures_inside():
+    wave = _wave_recs(1684, ["e2e-graph", "e2e-predictor"])
+    wave[0]["occurrences"][0]["fail"]["failure_message"] = "failed step: one"
+    wave[1]["occurrences"][0]["fail"]["failure_message"] = "failed step: two"
+    body = render_issue_body(_state(*wave), CFG, "now")
+    assert "2 distinct signatures inside" in body
+
+
+def test_cause_cap_shows_six_and_counts_the_rest():
+    recs = []
+    for i in range(8):
+        msg = f"AssertionError: cluster {chr(97 + i)} fell over"
+        recs.append(_rec(f"predictor/test_m{i}.py::test_a", "e2e-predictor",
+                         [_occ(1730, "e2e-predictor", _bid(i * 1000),
+                               _bid(i * 1000 + 500), message=msg)]))
+        recs.append(_rec(f"graph/test_m{i}.py::test_b", "e2e-graph",
+                         [_occ(1731, "e2e-graph", _bid(i * 1000 + 100),
+                               _bid(i * 1000 + 600), message=msg)]))
+    body = render_issue_body(_state(*recs), CFG, "now")
+    assert body.count("fell over") >= 6
+    assert "2 more shared signature(s) below the cut" in body
