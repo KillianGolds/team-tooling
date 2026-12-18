@@ -12,36 +12,6 @@
     "window": "state is a rolling window since v4: occurrences, sha_index entries and processed builds older than the window are pruned each run (git history of this file keeps every prior snapshot). FlakeRecord counts cover the window; first_seen_ever survives pruning."
   },
   "build_timings": {
-    "midstream:opendatahub-io/kserve:e2e-graph:2113696482874888192": {
-      "files_expected": 1,
-      "files_parsed": 1,
-      "result": "SUCCESS",
-      "test_count": 11,
-      "test_phase_s": 2071.516062234,
-      "tests_total_s": 4534.051,
-      "truncated": false,
-      "wall_clock_s": 4894
-    },
-    "midstream:opendatahub-io/kserve:e2e-graph:2113715466131214336": {
-      "files_expected": 1,
-      "files_parsed": 1,
-      "result": "SUCCESS",
-      "test_count": 11,
-      "test_phase_s": 2094.806450553,
-      "tests_total_s": 4634.128,
-      "truncated": false,
-      "wall_clock_s": 5111
-    },
-    "midstream:opendatahub-io/kserve:e2e-graph:2113735664297054208": {
-      "files_expected": 1,
-      "files_parsed": 1,
-      "result": "SUCCESS",
-      "test_count": 11,
-      "test_phase_s": 2110.715098852,
-      "tests_total_s": 4732.496,
-      "truncated": false,
-      "wall_clock_s": 6783
-    },
     "midstream:opendatahub-io/kserve:e2e-graph:2114737382287740928": {
       "files_expected": 1,
       "files_parsed": 1,
@@ -1672,6 +1642,16 @@
       "truncated": null,
       "wall_clock_s": 3819
     },
+    "midstream:opendatahub-io/kserve:e2e-graph:2133990547583406080": {
+      "files_expected": 1,
+      "files_parsed": 1,
+      "result": "SUCCESS",
+      "test_count": 11,
+      "test_phase_s": 2077.525697683,
+      "tests_total_s": 4696.827,
+      "truncated": false,
+      "wall_clock_s": 4633
+    },
     "midstream:opendatahub-io/kserve:e2e-kserve-module:2114602480972075008": {
       "files_expected": 0,
       "files_parsed": 0,
@@ -2532,35 +2512,15 @@
       "truncated": null,
       "wall_clock_s": 3110
     },
-    "midstream:opendatahub-io/kserve:e2e-llm-inference-service:2113696485387276288": {
-      "files_expected": 1,
-      "files_parsed": 1,
+    "midstream:opendatahub-io/kserve:e2e-kserve-module:2133962535429214208": {
+      "files_expected": 0,
+      "files_parsed": 0,
       "result": "SUCCESS",
-      "test_count": 50,
-      "test_phase_s": 4649.535306137,
-      "tests_total_s": 8037.497,
-      "truncated": false,
-      "wall_clock_s": 6666
-    },
-    "midstream:opendatahub-io/kserve:e2e-llm-inference-service:2113715466143797248": {
-      "files_expected": 1,
-      "files_parsed": 1,
-      "result": "SUCCESS",
-      "test_count": 50,
-      "test_phase_s": 3733.698435698,
-      "tests_total_s": 6277.801,
-      "truncated": false,
-      "wall_clock_s": 7266
-    },
-    "midstream:opendatahub-io/kserve:e2e-llm-inference-service:2113735665974775808": {
-      "files_expected": 1,
-      "files_parsed": 1,
-      "result": "FAILURE",
-      "test_count": 50,
-      "test_phase_s": 4457.849496629,
-      "tests_total_s": 7677.974,
-      "truncated": false,
-      "wall_clock_s": 8383
+      "test_count": null,
+      "test_phase_s": 2083.392244075,
+      "tests_total_s": null,
+      "truncated": null,
+      "wall_clock_s": 5727
     },
     "midstream:opendatahub-io/kserve:e2e-llm-inference-service:2114127885999542272": {
       "files_expected": 1,
@@ -4272,35 +4232,25 @@
       "truncated": null,
       "wall_clock_s": 3101
     },
-    "midstream:opendatahub-io/kserve:e2e-predictor:2113696490428829696": {
-      "files_expected": 1,
-      "files_parsed": 1,
-      "result": "SUCCESS",
-      "test_count": 71,
-      "test_phase_s": 1556.13331828,
-      "tests_total_s": 5584.5,
-      "truncated": false,
-      "wall_clock_s": 4343
+    "midstream:opendatahub-io/kserve:e2e-llm-inference-service:2133962538784657408": {
+      "files_expected": 0,
+      "files_parsed": 0,
+      "result": "FAILURE",
+      "test_count": null,
+      "test_phase_s": 40.691013049,
+      "tests_total_s": null,
+      "truncated": null,
+      "wall_clock_s": 4039
     },
-    "midstream:opendatahub-io/kserve:e2e-predictor:2113715466181545984": {
+    "midstream:opendatahub-io/kserve:e2e-llm-inference-service:2133990547629543424": {
       "files_expected": 1,
       "files_parsed": 1,
-      "result": "SUCCESS",
-      "test_count": 71,
-      "test_phase_s": 1505.351007807,
-      "tests_total_s": 5484.099,
+      "result": "FAILURE",
+      "test_count": 52,
+      "test_phase_s": 5357.486651936,
+      "tests_total_s": 8895.279,
       "truncated": false,
-      "wall_clock_s": 4998
-    },
-    "midstream:opendatahub-io/kserve:e2e-predictor:2113735667669274624": {
-      "files_expected": 1,
-      "files_parsed": 1,
-      "result": "SUCCESS",
-      "test_count": 71,
-      "test_phase_s": 1588.42664805,
-      "tests_total_s": 5356.0,
-      "truncated": false,
-      "wall_clock_s": 5463
+      "wall_clock_s": 8407
     },
     "midstream:opendatahub-io/kserve:e2e-predictor:2114737387316711424": {
       "files_expected": 1,
@@ -5892,35 +5842,15 @@
       "truncated": null,
       "wall_clock_s": 3967
     },
-    "midstream:opendatahub-io/kserve:e2e-raw:2113696494614745088": {
-      "files_expected": 2,
-      "files_parsed": 2,
-      "result": "SUCCESS",
-      "test_count": 20,
-      "test_phase_s": 1027.804869088,
-      "tests_total_s": 1909.755,
-      "truncated": false,
-      "wall_clock_s": 4078
-    },
-    "midstream:opendatahub-io/kserve:e2e-raw:2113715466219294720": {
-      "files_expected": 2,
-      "files_parsed": 2,
-      "result": "SUCCESS",
-      "test_count": 20,
-      "test_phase_s": 950.440969021,
-      "tests_total_s": 1910.327,
-      "truncated": false,
-      "wall_clock_s": 3873
-    },
-    "midstream:opendatahub-io/kserve:e2e-raw:2113735670173274112": {
-      "files_expected": 2,
-      "files_parsed": 2,
-      "result": "SUCCESS",
-      "test_count": 20,
-      "test_phase_s": 1050.549595848,
-      "tests_total_s": 2060.591,
-      "truncated": false,
-      "wall_clock_s": 5231
+    "midstream:opendatahub-io/kserve:e2e-predictor:2133990547742789632": {
+      "files_expected": 0,
+      "files_parsed": 0,
+      "result": "FAILURE",
+      "test_count": null,
+      "test_phase_s": 395.077040016,
+      "tests_total_s": null,
+      "truncated": null,
+      "wall_clock_s": 2680
     },
     "midstream:opendatahub-io/kserve:e2e-raw:2114737389833293824": {
       "files_expected": 2,
@@ -7612,6 +7542,26 @@
       "truncated": null,
       "wall_clock_s": 3141
     },
+    "midstream:opendatahub-io/kserve:e2e-raw:2133962547169071104": {
+      "files_expected": 0,
+      "files_parsed": 0,
+      "result": "FAILURE",
+      "test_count": null,
+      "test_phase_s": 19.500208393,
+      "tests_total_s": null,
+      "truncated": null,
+      "wall_clock_s": 4069
+    },
+    "midstream:opendatahub-io/kserve:e2e-raw:2133990547835064320": {
+      "files_expected": 2,
+      "files_parsed": 2,
+      "result": "SUCCESS",
+      "test_count": 26,
+      "test_phase_s": 1020.985354209,
+      "tests_total_s": 2001.332,
+      "truncated": false,
+      "wall_clock_s": 3645
+    },
     "midstream:opendatahub-io/kserve:e2e-tls-scanner:2120204310103986176": {
       "files_expected": 0,
       "files_parsed": 0,
@@ -8361,6 +8311,16 @@
       "tests_total_s": null,
       "truncated": null,
       "wall_clock_s": 3844
+    },
+    "midstream:opendatahub-io/kserve:e2e-tls-scanner:2133990548040585216": {
+      "files_expected": 0,
+      "files_parsed": 0,
+      "result": "SUCCESS",
+      "test_count": null,
+      "test_phase_s": 960.394766264,
+      "tests_total_s": null,
+      "truncated": null,
+      "wall_clock_s": 3748
     }
   },
   "flakes": {
@@ -8369,8 +8329,8 @@
       "first_seen": "2026-11-19T17:08:59+00:00",
       "first_seen_ever": "2026-07-06T13:12:18+00:00",
       "job": "e2e-graph",
-      "last_failure_url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2227/pull-ci-opendatahub-io-kserve-master-e2e-graph/2132461897516060672",
-      "last_seen": "2026-12-14T20:59:18+00:00",
+      "last_failure_url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-graph/2133962532908437504",
+      "last_seen": "2026-12-18T19:36:51+00:00",
       "nodeid": "<job-level>",
       "occurrences": [
         {
@@ -8622,6 +8582,31 @@
           },
           "sha": "d593117ecd45192627a8acfd77ec69790e6fff41",
           "tag": "same_base"
+        },
+        {
+          "classification": "suspected",
+          "fail": {
+            "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+            "branch": "master",
+            "build_id": "2133962532908437504",
+            "failure_message": "failed step: e2e-graph",
+            "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-graph",
+            "no_results_reason": "test_failure",
+            "outcome": "fail",
+            "timestamp": "2026-12-18T17:31:56+00:00",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-graph/2133962532908437504"
+          },
+          "pass": {
+            "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+            "branch": "master",
+            "build_id": "2133990547583406080",
+            "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-graph",
+            "outcome": "pass",
+            "timestamp": "2026-12-18T19:36:51+00:00",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-graph/2133990547583406080"
+          },
+          "sha": "c17bb2d6dabac4e537bb58effeca0c0c682dab8c",
+          "tag": "same_base"
         }
       ],
       "origin": "midstream",
@@ -8637,9 +8622,10 @@
         "3eced95f648b46f71d2da167520981aea8ebda5d",
         "0fb531ae24b93b0fe38364599f95372876e452c3",
         "1a38b5f4dafedcd557c51dd7007b1d4b33708a6c",
-        "d593117ecd45192627a8acfd77ec69790e6fff41"
+        "d593117ecd45192627a8acfd77ec69790e6fff41",
+        "c17bb2d6dabac4e537bb58effeca0c0c682dab8c"
       ],
-      "suspected_count": 8
+      "suspected_count": 9
     },
     "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario1": {
       "confirmed_count": 1,
@@ -8965,8 +8951,8 @@
       "first_seen": "2026-11-19T02:00:40+00:00",
       "first_seen_ever": "2026-07-07T15:21:10+00:00",
       "job": "e2e-kserve-module",
-      "last_failure_url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/1928/pull-ci-opendatahub-io-kserve-master-e2e-kserve-module/2132445012531613696",
-      "last_seen": "2026-12-14T15:18:27+00:00",
+      "last_failure_url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-kserve-module/2133634377832206336",
+      "last_seen": "2026-12-18T18:03:44+00:00",
       "nodeid": "<job-level>",
       "occurrences": [
         {
@@ -9068,6 +9054,31 @@
           },
           "sha": "010fc2788bad4e13ead1336f35bbcd708e05c77e",
           "tag": "same_base"
+        },
+        {
+          "classification": "suspected",
+          "fail": {
+            "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+            "branch": "master",
+            "build_id": "2133634377832206336",
+            "failure_message": "failed step: e2e-kserve-module",
+            "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-kserve-module",
+            "no_results_reason": "test_failure",
+            "outcome": "fail",
+            "timestamp": "2026-12-17T19:36:09+00:00",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-kserve-module/2133634377832206336"
+          },
+          "pass": {
+            "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+            "branch": "master",
+            "build_id": "2133962535429214208",
+            "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-kserve-module",
+            "outcome": "pass",
+            "timestamp": "2026-12-18T18:03:44+00:00",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-kserve-module/2133962535429214208"
+          },
+          "sha": "c17bb2d6dabac4e537bb58effeca0c0c682dab8c",
+          "tag": "same_base"
         }
       ],
       "origin": "midstream",
@@ -9077,9 +9088,10 @@
         "b1ad8280050674fe7d16e3cd651e0383d53616c0",
         "8e7710acd57916abbe4a37ae4d82e3b4fef1ad4f",
         "e34016911ecc6e8f98d9149c2d5709488ea80147",
-        "010fc2788bad4e13ead1336f35bbcd708e05c77e"
+        "010fc2788bad4e13ead1336f35bbcd708e05c77e",
+        "c17bb2d6dabac4e537bb58effeca0c0c682dab8c"
       ],
-      "suspected_count": 4
+      "suspected_count": 5
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|<job-level>": {
       "confirmed_count": 4,
@@ -11515,8 +11527,8 @@
       "first_seen": "2026-11-19T17:11:05+00:00",
       "first_seen_ever": "2026-06-30T15:29:19+00:00",
       "job": "e2e-raw",
-      "last_failure_url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2194/pull-ci-opendatahub-io-kserve-release-v0.17-e2e-raw/2131493092228861952",
-      "last_seen": "2026-12-11T22:11:35+00:00",
+      "last_failure_url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133962547169071104",
+      "last_seen": "2026-12-18T19:20:24+00:00",
       "nodeid": "<job-level>",
       "occurrences": [
         {
@@ -11718,6 +11730,31 @@
           },
           "sha": "4b182079e578905004f1859bff3dcbb96eb8b8c7",
           "tag": "same_base"
+        },
+        {
+          "classification": "suspected",
+          "fail": {
+            "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+            "branch": "master",
+            "build_id": "2133962547169071104",
+            "failure_message": "failed step: e2e-raw",
+            "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+            "no_results_reason": "test_failure",
+            "outcome": "fail",
+            "timestamp": "2026-12-18T17:36:09+00:00",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133962547169071104"
+          },
+          "pass": {
+            "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+            "branch": "master",
+            "build_id": "2133990547835064320",
+            "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+            "outcome": "pass",
+            "timestamp": "2026-12-18T19:20:24+00:00",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133990547835064320"
+          },
+          "sha": "c17bb2d6dabac4e537bb58effeca0c0c682dab8c",
+          "tag": "same_base"
         }
       ],
       "origin": "midstream",
@@ -11731,9 +11768,10 @@
         "f904e3dcae9c67f3bf3b1d563dda9a5c66a28410",
         "3eced95f648b46f71d2da167520981aea8ebda5d",
         "0fb531ae24b93b0fe38364599f95372876e452c3",
-        "4b182079e578905004f1859bff3dcbb96eb8b8c7"
+        "4b182079e578905004f1859bff3dcbb96eb8b8c7",
+        "c17bb2d6dabac4e537bb58effeca0c0c682dab8c"
       ],
-      "suspected_count": 8
+      "suspected_count": 9
     },
     "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_canary_raw_deployment.py::test_canary_rollback": {
       "confirmed_count": 0,
@@ -11783,8 +11821,8 @@
       "first_seen": "2026-11-19T01:17:37+00:00",
       "first_seen_ever": "2026-11-10T22:15:15+00:00",
       "job": "e2e-tls-scanner",
-      "last_failure_url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2212/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2131502507770253312",
-      "last_seen": "2026-12-11T23:03:20+00:00",
+      "last_failure_url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2133962549681459200",
+      "last_seen": "2026-12-18T19:22:05+00:00",
       "nodeid": "<job-level>",
       "occurrences": [
         {
@@ -12011,6 +12049,31 @@
           },
           "sha": "a592c5ec036144b5bb5f2baec93b503e3344e1b2",
           "tag": "same_base"
+        },
+        {
+          "classification": "suspected",
+          "fail": {
+            "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+            "branch": "master",
+            "build_id": "2133962549681459200",
+            "failure_message": "failed step: setup-llmisvc",
+            "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner",
+            "no_results_reason": "test_failure",
+            "outcome": "fail",
+            "timestamp": "2026-12-18T17:32:25+00:00",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2133962549681459200"
+          },
+          "pass": {
+            "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+            "branch": "master",
+            "build_id": "2133990548040585216",
+            "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner",
+            "outcome": "pass",
+            "timestamp": "2026-12-18T19:22:05+00:00",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2133990548040585216"
+          },
+          "sha": "c17bb2d6dabac4e537bb58effeca0c0c682dab8c",
+          "tag": "same_base"
         }
       ],
       "origin": "midstream",
@@ -12025,9 +12088,10 @@
         "3cb349baafb0d6d26a250826c7ab52c3e313ee00",
         "1a38b5f4dafedcd557c51dd7007b1d4b33708a6c",
         "206dc003b9d18d8a7ea44c48a257ae0345f41a75",
-        "a592c5ec036144b5bb5f2baec93b503e3344e1b2"
+        "a592c5ec036144b5bb5f2baec93b503e3344e1b2",
+        "c17bb2d6dabac4e537bb58effeca0c0c682dab8c"
       ],
-      "suspected_count": 9
+      "suspected_count": 10
     }
   },
   "processed_builds": {
@@ -12856,6 +12920,16 @@
       "result": "FAILURE",
       "run": true
     },
+    "midstream:opendatahub-io/kserve:e2e-graph:2133990547583406080": {
+      "discarded": false,
+      "result": "SUCCESS",
+      "run": true
+    },
+    "midstream:opendatahub-io/kserve:e2e-graph:2134001962964750336": {
+      "discarded": false,
+      "result": "FAILURE",
+      "run": true
+    },
     "midstream:opendatahub-io/kserve:e2e-kserve-module:2121836682276769792": {
       "discarded": false,
       "result": "FAILURE",
@@ -13159,6 +13233,11 @@
     "midstream:opendatahub-io/kserve:e2e-kserve-module:2133634377832206336": {
       "discarded": false,
       "result": "FAILURE",
+      "run": true
+    },
+    "midstream:opendatahub-io/kserve:e2e-kserve-module:2133962535429214208": {
+      "discarded": false,
+      "result": "SUCCESS",
       "run": true
     },
     "midstream:opendatahub-io/kserve:e2e-llm-inference-service:2121836682318712832": {
@@ -13952,6 +14031,21 @@
       "run": true
     },
     "midstream:opendatahub-io/kserve:e2e-llm-inference-service:2133634380340400128": {
+      "discarded": false,
+      "result": "FAILURE",
+      "run": true
+    },
+    "midstream:opendatahub-io/kserve:e2e-llm-inference-service:2133962538784657408": {
+      "discarded": false,
+      "result": "FAILURE",
+      "run": true
+    },
+    "midstream:opendatahub-io/kserve:e2e-llm-inference-service:2133990547629543424": {
+      "discarded": false,
+      "result": "FAILURE",
+      "run": true
+    },
+    "midstream:opendatahub-io/kserve:e2e-llm-inference-service:2134001965498109952": {
       "discarded": false,
       "result": "FAILURE",
       "run": true
@@ -14792,6 +14886,21 @@
       "run": true
     },
     "midstream:opendatahub-io/kserve:e2e-predictor:2133962542135906304": {
+      "discarded": false,
+      "result": "FAILURE",
+      "run": true
+    },
+    "midstream:opendatahub-io/kserve:e2e-predictor:2133990547742789632": {
+      "discarded": false,
+      "result": "FAILURE",
+      "run": true
+    },
+    "midstream:opendatahub-io/kserve:e2e-predictor:2134001968832581632": {
+      "discarded": false,
+      "result": "FAILURE",
+      "run": true
+    },
+    "midstream:opendatahub-io/kserve:e2e-predictor:2134016638238855168": {
       "discarded": false,
       "result": "FAILURE",
       "run": true
@@ -15646,6 +15755,21 @@
       "result": "FAILURE",
       "run": true
     },
+    "midstream:opendatahub-io/kserve:e2e-raw:2133962547169071104": {
+      "discarded": false,
+      "result": "FAILURE",
+      "run": true
+    },
+    "midstream:opendatahub-io/kserve:e2e-raw:2133990547835064320": {
+      "discarded": false,
+      "result": "SUCCESS",
+      "run": true
+    },
+    "midstream:opendatahub-io/kserve:e2e-raw:2134001971349164032": {
+      "discarded": false,
+      "result": "FAILURE",
+      "run": true
+    },
     "midstream:opendatahub-io/kserve:e2e-tls-scanner:2121836682360655872": {
       "discarded": false,
       "result": "FAILURE",
@@ -16290,6 +16414,21 @@
       "discarded": false,
       "result": "FAILURE",
       "run": true
+    },
+    "midstream:opendatahub-io/kserve:e2e-tls-scanner:2133977234053009408": {
+      "discarded": false,
+      "result": "FAILURE",
+      "run": true
+    },
+    "midstream:opendatahub-io/kserve:e2e-tls-scanner:2133990548040585216": {
+      "discarded": false,
+      "result": "SUCCESS",
+      "run": true
+    },
+    "midstream:opendatahub-io/kserve:e2e-tls-scanner:2134001974704607232": {
+      "discarded": false,
+      "result": "FAILURE",
+      "run": true
     }
   },
   "sha_index": {
@@ -16841,23 +16980,6 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2201/pull-ci-opendatahub-io-kserve-master-e2e-graph/2124814324043091968"
       }
     },
-    "midstream|opendatahub-io/kserve|e2e-graph|<job-level>|52f829d7298012da878d368f0f12477b2619d41f": {
-      "counted": false,
-      "fail": {
-        "base_sha": "68c4696cf142be2621b59b52ba197a3e31bd900c",
-        "branch": "master",
-        "build_id": "2123138729064271872",
-        "failure_message": null,
-        "has_results": false,
-        "head_verified": true,
-        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-graph",
-        "no_results_reason": "setup_failure",
-        "outcome": "fail",
-        "timestamp": "2026-11-18T19:54:01+00:00",
-        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2149/pull-ci-opendatahub-io-kserve-master-e2e-graph/2123138729064271872"
-      },
-      "pass": null
-    },
     "midstream|opendatahub-io/kserve|e2e-graph|<job-level>|5c7f5791d65e5f64b4d7880cd146a81c2f92f8d0": {
       "counted": false,
       "fail": {
@@ -17273,7 +17395,7 @@
       }
     },
     "midstream|opendatahub-io/kserve|e2e-graph|<job-level>|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
-      "counted": false,
+      "counted": true,
       "fail": {
         "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
         "branch": "master",
@@ -17287,7 +17409,18 @@
         "timestamp": "2026-12-18T17:31:56+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-graph/2133962532908437504"
       },
-      "pass": null
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547583406080",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-graph",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:36:51+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-graph/2133990547583406080"
+      }
     },
     "midstream|opendatahub-io/kserve|e2e-graph|<job-level>|c55774ca0081144c0911e74e701ae8ad096f9c1c": {
       "counted": false,
@@ -17366,6 +17499,23 @@
         "timestamp": "2026-12-08T19:19:12+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/1928/pull-ci-opendatahub-io-kserve-master-e2e-graph/2130350460723269632"
       }
+    },
+    "midstream|opendatahub-io/kserve|e2e-graph|<job-level>|ca4c6b1197eeef9feb6b32c2796a01d36deb39c4": {
+      "counted": false,
+      "fail": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2134001962964750336",
+        "failure_message": "failed step: Build image kserve-agent from the repository",
+        "has_results": false,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-graph",
+        "no_results_reason": "setup_failure",
+        "outcome": "fail",
+        "timestamp": "2026-12-18T19:21:38+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2242/pull-ci-opendatahub-io-kserve-master-e2e-graph/2134001962964750336"
+      },
+      "pass": null
     },
     "midstream|opendatahub-io/kserve|e2e-graph|<job-level>|cf68b6794131615c419c4a031b892a0ae91d4f9f": {
       "counted": false,
@@ -18337,6 +18487,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-10T19:45:11+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-graph/2131090037251510272"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario10|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547583406080",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-graph",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:36:51+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-graph/2133990547583406080"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario10|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -19314,6 +19480,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-graph/2131090037251510272"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario1|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547583406080",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-graph",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:36:51+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-graph/2133990547583406080"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario1|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -20276,6 +20458,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-10T19:45:11+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-graph/2131090037251510272"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario2|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547583406080",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-graph",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:36:51+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-graph/2133990547583406080"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario2|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -21253,6 +21451,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-graph/2131090037251510272"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario3|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547583406080",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-graph",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:36:51+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-graph/2133990547583406080"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario3|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -22228,6 +22442,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-graph/2131090037251510272"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario4|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547583406080",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-graph",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:36:51+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-graph/2133990547583406080"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario4|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -23201,6 +23431,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-10T19:45:11+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-graph/2131090037251510272"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario5|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547583406080",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-graph",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:36:51+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-graph/2133990547583406080"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario5|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -24179,6 +24425,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-graph/2131090037251510272"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario6|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547583406080",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-graph",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:36:51+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-graph/2133990547583406080"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario6|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -25152,6 +25414,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-10T19:45:11+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-graph/2131090037251510272"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario7|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547583406080",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-graph",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:36:51+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-graph/2133990547583406080"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario7|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -26130,6 +26408,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-graph/2131090037251510272"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario8|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547583406080",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-graph",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:36:51+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-graph/2133990547583406080"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario8|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -27104,6 +27398,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-10T19:45:11+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-graph/2131090037251510272"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario9|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547583406080",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-graph",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:36:51+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-graph/2133990547583406080"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_ig_scenario9|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -28082,6 +28392,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-graph/2131090037251510272"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_inference_graph|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547583406080",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-graph",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:36:51+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-graph/2133990547583406080"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-graph|graph/test_inference_graph.py::test_inference_graph|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -28432,23 +28758,6 @@
       },
       "pass": null
     },
-    "midstream|opendatahub-io/kserve|e2e-kserve-module|<job-level>|17efa7b25a6aba469a23531768693d008a762788": {
-      "counted": false,
-      "fail": {
-        "base_sha": "68c4696cf142be2621b59b52ba197a3e31bd900c",
-        "branch": "master",
-        "build_id": "2123165947291242496",
-        "failure_message": null,
-        "has_results": false,
-        "head_verified": true,
-        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-kserve-module",
-        "no_results_reason": "setup_failure",
-        "outcome": "fail",
-        "timestamp": "2026-11-18T21:27:03+00:00",
-        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2195/pull-ci-opendatahub-io-kserve-master-e2e-kserve-module/2123165947291242496"
-      },
-      "pass": null
-    },
     "midstream|opendatahub-io/kserve|e2e-kserve-module|<job-level>|1d5c895f56ac525c55feb3958a4f4004417968a0": {
       "counted": false,
       "fail": {
@@ -28700,7 +29009,7 @@
       }
     },
     "midstream|opendatahub-io/kserve|e2e-kserve-module|<job-level>|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
-      "counted": false,
+      "counted": true,
       "fail": {
         "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
         "branch": "master",
@@ -28714,7 +29023,18 @@
         "timestamp": "2026-12-17T19:36:09+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-kserve-module/2133634377832206336"
       },
-      "pass": null
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133962535429214208",
+        "has_results": false,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-kserve-module",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T18:03:44+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-kserve-module/2133962535429214208"
+      }
     },
     "midstream|opendatahub-io/kserve|e2e-kserve-module|<job-level>|c99951b0c1e62763ece5a51c866adfb1a296938f": {
       "counted": false,
@@ -29417,23 +29737,6 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2149/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2124520399986233344"
       }
     },
-    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|<job-level>|52f829d7298012da878d368f0f12477b2619d41f": {
-      "counted": false,
-      "fail": {
-        "base_sha": "68c4696cf142be2621b59b52ba197a3e31bd900c",
-        "branch": "master",
-        "build_id": "2123138729102020608",
-        "failure_message": null,
-        "has_results": false,
-        "head_verified": true,
-        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
-        "no_results_reason": "setup_failure",
-        "outcome": "fail",
-        "timestamp": "2026-11-18T19:54:01+00:00",
-        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2149/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2123138729102020608"
-      },
-      "pass": null
-    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|<job-level>|6009accb5eb2eb7ed496c9c950e7d4b5eb12b71b": {
       "counted": false,
       "fail": null,
@@ -29878,15 +30181,15 @@
       "fail": {
         "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
         "branch": "master",
-        "build_id": "2133634380340400128",
+        "build_id": "2133990547629543424",
         "failure_message": "failed step: e2e-llm-inference-service",
-        "has_results": false,
+        "has_results": true,
         "head_verified": true,
         "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
-        "no_results_reason": "test_failure",
+        "no_results_reason": null,
         "outcome": "fail",
-        "timestamp": "2026-12-17T19:36:00+00:00",
-        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133634380340400128"
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
       },
       "pass": null
     },
@@ -29970,6 +30273,23 @@
         "timestamp": "2026-12-02T13:06:33+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/1928/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2128083013651664896"
       }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|<job-level>|ca4c6b1197eeef9feb6b32c2796a01d36deb39c4": {
+      "counted": false,
+      "fail": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2134001965498109952",
+        "failure_message": "failed step: Build image kserve-agent from the repository",
+        "has_results": false,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": "setup_failure",
+        "outcome": "fail",
+        "timestamp": "2026-12-18T19:21:38+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2242/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2134001965498109952"
+      },
+      "pass": null
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|<job-level>|d593117ecd45192627a8acfd77ec69790e6fff41": {
       "counted": false,
@@ -30882,6 +31202,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_accelerator_config.py::test_cpu_accelerator_preset_applies_to_workload|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_accelerator_config.py::test_cpu_accelerator_preset_applies_to_workload|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -31777,6 +32113,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_accelerator_config.py::test_cpu_accelerator_preset_serves_inference[cluster_cpu-cluster_single_node-router-managed-model-fb-opt-125m-workload-non-root]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_accelerator_config.py::test_cpu_accelerator_preset_serves_inference[cluster_cpu-cluster_single_node-router-managed-model-fb-opt-125m-workload-non-root]|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -32676,6 +33028,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_accelerator_config.py::test_cpu_accelerator_preset_user_image_wins|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_accelerator_config.py::test_cpu_accelerator_preset_user_image_wins|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -33071,6 +33439,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_flow_control.py::test_flow_control_serves_higher_priority_first[cluster_cpu-cluster_single_node-concurrency-detector-one-slot]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_flow_control.py::test_flow_control_serves_higher_priority_first[cluster_cpu-cluster_single_node-concurrency-detector-one-slot]|c98f8f1493d20433906ecf565cfa9cd8693f58dd": {
@@ -34045,6 +34429,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_flow_control.py::test_flow_control_smoke[cluster_cpu-cluster_single_node-flow-control-legacy-saturation-detector]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_flow_control.py::test_flow_control_smoke[cluster_cpu-cluster_single_node-flow-control-legacy-saturation-detector]|c98f8f1493d20433906ecf565cfa9cd8693f58dd": {
       "counted": false,
       "fail": null,
@@ -34311,6 +34711,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_flow_control.py::test_flow_control_smoke[cluster_cpu-cluster_single_node-flow-control-round-robin]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_flow_control.py::test_flow_control_smoke[cluster_cpu-cluster_single_node-flow-control-round-robin]|c98f8f1493d20433906ecf565cfa9cd8693f58dd": {
@@ -35899,6 +36315,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_gateway_section_name.py::test_gateway_section_name_propagation[cluster_single_node-cluster_cpu-with-section-name]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_gateway_section_name.py::test_gateway_section_name_propagation[cluster_single_node-cluster_cpu-with-section-name]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -36857,6 +37289,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_gateway_section_name.py::test_gateway_section_name_propagation[cluster_single_node-cluster_cpu-without-section-name]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_gateway_section_name.py::test_gateway_section_name_propagation[cluster_single_node-cluster_cpu-without-section-name]|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -37831,6 +38279,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_auth.py::test_llm_auth_disabled_no_token_required[cluster_cpu-cluster_single_node-auth-disabled]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_auth.py::test_llm_auth_disabled_no_token_required[cluster_cpu-cluster_single_node-auth-disabled]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -38790,6 +39254,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_auth.py::test_llm_auth_enabled_requires_token[cluster_cpu-cluster_single_node-auth-enabled-default]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_auth.py::test_llm_auth_enabled_requires_token[cluster_cpu-cluster_single_node-auth-enabled-default]|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -39763,6 +40243,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_auth.py::test_llm_auth_invalid_token_rejected[cluster_cpu-cluster_single_node-auth-invalid-token]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_auth.py::test_llm_auth_invalid_token_rejected[cluster_cpu-cluster_single_node-auth-invalid-token]|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -41683,6 +42179,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_multi_node-router-managed-workload-simulated-dp-ep-cpu-model-fb-opt-125m]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_multi_node-router-managed-workload-simulated-dp-ep-cpu-model-fb-opt-125m]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -42641,6 +43153,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-custom-route-timeout-pd-scheduler-managed-workload-pd-cpu-model-fb-opt-125m]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-custom-route-timeout-pd-scheduler-managed-workload-pd-cpu-model-fb-opt-125m]|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -43615,6 +44143,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-custom-route-timeout-scheduler-managed-workload-single-cpu-model-fb-opt-125m]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-custom-route-timeout-scheduler-managed-workload-single-cpu-model-fb-opt-125m]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -44573,6 +45117,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-scheduler-v06-nonzero-threshold-migration-workload-llmd-simulator-pd]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-scheduler-v06-nonzero-threshold-migration-workload-llmd-simulator-pd]|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -45535,6 +46095,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-scheduler-v06-pd-config-migration-workload-llmd-simulator-pd]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-scheduler-v06-pd-config-migration-workload-llmd-simulator-pd]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -46493,6 +47069,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-scheduler-with-configmap-ref-workload-llmd-simulator]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-scheduler-with-configmap-ref-workload-llmd-simulator]|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -47455,6 +48047,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-scheduler-with-custom-template-workload-llmd-simulator]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-scheduler-with-custom-template-workload-llmd-simulator]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -48415,6 +49023,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-scheduler-with-inline-config-workload-llmd-simulator]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-scheduler-with-inline-config-workload-llmd-simulator]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -48782,6 +49406,23 @@
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-scheduler-with-precise-prefix-cache-inline-config-scheduler-prometheus-scrape-workload-llmd-simulator-kvcache]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "failure_message": "AssertionError: Missing true conditions: {'Ready', 'WorkloadsReady'}, expected {'TokenizerReady', 'Ready', 'RouterReady', 'WorkloadsReady'}, got [{'lastTransitionTime': '2026-12-18T19:12:27Z', 'severity': 'Info', 'status': 'True', 'type': 'HTTPRoutesReady'}, {'lastTransitionTime': '2026-12-18T19:12:27Z', 'severity': 'Info', 'status': 'True', 'type': 'InferencePoolReady'}, {'lastTransitionTime': '2026-12-18T19:12:27Z', 'message': 'Deployment does not have minimum availability.', 'reason': 'MinimumReplicasUnavailable', 'severity': 'Info', 'status': 'False', 'type': 'MainWorkloadReady'}, {'lastTransitionTime': '2026-12-18T19:12:27Z', 'status': 'True', 'type': 'PresetsCombined'}, {'lastTransitionTime': '2026-12-18T19:12:27Z', 'message': 'Deployment does not have minimum availability.', 'reason': 'MinimumReplicasUnavailable', 'status': 'False', 'type': 'Ready'}, {'lastTransitionTime': '2026-12-18T19:13:02Z', 'status': 'True', 'type': 'RouterReady'}, {'lastTransitionTime': '2026-12-18T19:12:53Z', 'severity': 'Info', 'status': 'True', 'type': 'SchedulerWorkloadReady'}, {'lastTransitionTime': '2026-12-18T19:13:02Z', 'severity': 'Info', 'status': 'True', 'type': 'TokenizerReady'}, {'lastTransitionTime': '2026-12-18T19:12:27Z', 'message': 'Deployment does not have minimum availability.', 'reason': 'MinimumReplicasUnavailable', 'status': 'False', 'type': 'WorkloadsReady'}]",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "fail",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      },
+      "pass": null
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-scheduler-with-precise-prefix-cache-inline-config-scheduler-prometheus-scrape-workload-llmd-simulator-kvcache]|c98f8f1493d20433906ecf565cfa9cd8693f58dd": {
       "counted": false,
@@ -50344,6 +50985,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-scheduler-with-precise-prefix-cache-template-args-config-workload-llmd-simulator-kvcache]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-scheduler-with-precise-prefix-cache-template-args-config-workload-llmd-simulator-kvcache]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -51304,6 +51961,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-scheduler-with-replicas-workload-llmd-simulator]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-scheduler-with-replicas-workload-llmd-simulator]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -51670,6 +52343,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-scheduler-with-tokenizer-kvcache-scheduler-prometheus-scrape-workload-llmd-simulator-kvcache]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-scheduler-with-tokenizer-kvcache-scheduler-prometheus-scrape-workload-llmd-simulator-kvcache]|c98f8f1493d20433906ecf565cfa9cd8693f58dd": {
@@ -53237,6 +53926,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-workload-llmd-simulator-model-qwen2.5-0.5b]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-workload-llmd-simulator-model-qwen2.5-0.5b]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -54195,6 +54900,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-workload-llmd-simulator0]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-workload-llmd-simulator0]|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -55157,6 +55878,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-workload-llmd-simulator1]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-workload-llmd-simulator1]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -56115,6 +56852,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-workload-llmd-simulator2]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-workload-llmd-simulator2]|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -57077,6 +57830,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-workload-pd-cpu-model-fb-opt-125m]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-workload-pd-cpu-model-fb-opt-125m]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -57987,6 +58756,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-workload-single-cpu-model-fb-opt-125m-oci]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-workload-single-cpu-model-fb-opt-125m-oci]|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -58961,6 +59746,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-workload-single-cpu-model-fb-opt-125m-with-lora-hf0]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-workload-single-cpu-model-fb-opt-125m-with-lora-hf0]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -59931,6 +60732,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-workload-single-cpu-model-fb-opt-125m-with-lora-hf1]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-workload-single-cpu-model-fb-opt-125m-with-lora-hf1]|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -60905,6 +61722,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-workload-single-cpu-model-fb-opt-125m]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-managed-workload-single-cpu-model-fb-opt-125m]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -61863,6 +62696,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-no-scheduler-workload-single-cpu-model-fb-opt-125m]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-no-scheduler-workload-single-cpu-model-fb-opt-125m]|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -62825,6 +63674,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-with-gateway-ref-router-with-managed-route-model-fb-opt-125m-workload-llmd-simulator]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-with-gateway-ref-router-with-managed-route-model-fb-opt-125m-workload-llmd-simulator]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -63783,6 +64648,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-with-refs-pd-scheduler-managed-workload-pd-cpu-model-fb-opt-125m]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-with-refs-pd-scheduler-managed-workload-pd-cpu-model-fb-opt-125m]|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -64755,6 +65636,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-with-refs-scheduler-managed-workload-single-cpu-model-fb-opt-125m]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service.py::test_llm_inference_service[cluster_cpu-cluster_single_node-router-with-refs-scheduler-managed-workload-single-cpu-model-fb-opt-125m]|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -66282,6 +67179,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service_stop.py::test_llm_stop_feature[cluster_cpu-cluster_single_node-router-managed-workload-single-cpu-model-fb-opt-125m]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_inference_service_stop.py::test_llm_stop_feature[cluster_cpu-cluster_single_node-router-managed-workload-single-cpu-model-fb-opt-125m]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -67160,6 +68073,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_lora_adapters.py::test_llm_with_lora_adapters[cluster_cpu-multiple-lora-adapters-one-pvc]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_lora_adapters.py::test_llm_with_lora_adapters[cluster_cpu-multiple-lora-adapters-one-pvc]|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -68122,6 +69051,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_lora_adapters.py::test_llm_with_lora_adapters[cluster_cpu-multiple-lora-adapters]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_lora_adapters.py::test_llm_with_lora_adapters[cluster_cpu-multiple-lora-adapters]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -69082,6 +70027,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_lora_adapters.py::test_llm_with_lora_adapters[cluster_cpu-single-lora-adapter-hf]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_lora_adapters.py::test_llm_with_lora_adapters[cluster_cpu-single-lora-adapter-hf]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -69960,6 +70921,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_lora_adapters.py::test_llm_with_lora_adapters[cluster_cpu-single-lora-adapter-pvc]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_lora_adapters.py::test_llm_with_lora_adapters[cluster_cpu-single-lora-adapter-pvc]|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -70866,6 +71843,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_model_routing_only.py::test_model_based_routing_only[cluster_single_node-cluster_cpu-gateway]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_model_routing_only.py::test_model_based_routing_only[cluster_single_node-cluster_cpu-gateway]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -71761,6 +72754,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_model_routing_only.py::test_model_based_routing_only[cluster_single_node-cluster_cpu-service]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_model_routing_only.py::test_model_based_routing_only[cluster_single_node-cluster_cpu-service]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -72641,6 +73650,23 @@
         "timestamp": "2026-12-12T23:35:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_tls.py::test_llm_tls_resources[cluster_cpu-cluster_single_node-router-managed-workload-pd-cpu-model-fb-opt-125m]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "failure_message": "AssertionError: Missing true conditions: {'WorkloadsReady', 'Ready'}, expected {'WorkloadsReady', 'Ready', 'RouterReady'}, got [{'lastTransitionTime': '2026-12-18T19:52:20Z', 'message': 'the DisaggregatedSet feature gate is disabled', 'reason': 'FeatureGateDisabled', 'severity': 'Info', 'status': 'False', 'type': 'DisaggregatedSetUsed'}, {'lastTransitionTime': '2026-12-18T19:52:20Z', 'severity': 'Info', 'status': 'True', 'type': 'HTTPRoutesReady'}, {'lastTransitionTime': '2026-12-18T19:52:20Z', 'severity': 'Info', 'status': 'True', 'type': 'InferencePoolReady'}, {'lastTransitionTime': '2026-12-18T19:55:05Z', 'severity': 'Info', 'status': 'True', 'type': 'MainWorkloadReady'}, {'lastTransitionTime': '2026-12-18T19:52:20Z', 'message': 'Deployment does not have minimum availability.', 'reason': 'MinimumReplicasUnavailable', 'severity': 'Info', 'status': 'False', 'type': 'PrefillWorkloadReady'}, {'lastTransitionTime': '2026-12-18T19:52:20Z', 'status': 'True', 'type': 'PresetsCombined'}, {'lastTransitionTime': '2026-12-18T19:52:20Z', 'message': 'Deployment does not have minimum availability.', 'reason': 'MinimumReplicasUnavailable', 'status': 'False', 'type': 'Ready'}, {'lastTransitionTime': '2026-12-18T19:52:48Z', 'status': 'True', 'type': 'RouterReady'}, {'lastTransitionTime': '2026-12-18T19:52:48Z', 'severity': 'Info', 'status': 'True', 'type': 'SchedulerWorkloadReady'}, {'lastTransitionTime': '2026-12-18T19:52:20Z', 'message': 'Deployment does not have minimum availability.', 'reason': 'MinimumReplicasUnavailable', 'status': 'False', 'type': 'WorkloadsReady'}]",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "fail",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      },
+      "pass": null
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_llm_tls.py::test_llm_tls_resources[cluster_cpu-cluster_single_node-router-managed-workload-pd-cpu-model-fb-opt-125m]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
@@ -73682,6 +74708,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_prestop_hook.py::test_prestop_hook[cluster_cpu-cluster_single_node-router-managed-workload-single-cpu-model-fb-opt-125m]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_prestop_hook.py::test_prestop_hook[cluster_cpu-cluster_single_node-router-managed-workload-single-cpu-model-fb-opt-125m]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -74642,6 +75684,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2221/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2131862984601899008"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_rolling_upgrade.py::test_rolling_upgrade_coordination[cluster_cpu-cluster_single_node-router-managed-workload-llmd-simulator-model-fb-opt-125m]|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547629543424",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T20:39:46+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2133990547629543424"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|llmisvc/test_rolling_upgrade.py::test_rolling_upgrade_coordination[cluster_cpu-cluster_single_node-router-managed-workload-llmd-simulator-model-fb-opt-125m]|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -75367,23 +76425,6 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2201/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2124814327390146560"
       }
     },
-    "midstream|opendatahub-io/kserve|e2e-predictor|<job-level>|52f829d7298012da878d368f0f12477b2619d41f": {
-      "counted": false,
-      "fail": {
-        "base_sha": "68c4696cf142be2621b59b52ba197a3e31bd900c",
-        "branch": "master",
-        "build_id": "2123138729139769344",
-        "failure_message": null,
-        "has_results": false,
-        "head_verified": true,
-        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-predictor",
-        "no_results_reason": "setup_failure",
-        "outcome": "fail",
-        "timestamp": "2026-11-18T19:54:01+00:00",
-        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2149/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2123138729139769344"
-      },
-      "pass": null
-    },
     "midstream|opendatahub-io/kserve|e2e-predictor|<job-level>|5c7f5791d65e5f64b4d7880cd146a81c2f92f8d0": {
       "counted": false,
       "fail": null,
@@ -75521,15 +76562,15 @@
       "fail": {
         "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
         "branch": "master",
-        "build_id": "2133678828944363520",
-        "failure_message": "failed step: Build image kserve-agent from the repository",
+        "build_id": "2134016638238855168",
+        "failure_message": null,
         "has_results": false,
-        "head_verified": true,
+        "head_verified": false,
         "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-predictor",
         "no_results_reason": "setup_failure",
         "outcome": "fail",
-        "timestamp": "2026-12-17T21:49:43+00:00",
-        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2237/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2133678828944363520"
+        "timestamp": "2026-12-18T20:03:16+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2237/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2134016638238855168"
       },
       "pass": {
         "base_sha": "04f6fb562a98f20bed7e3dfe67ab5266afec3296",
@@ -75803,15 +76844,15 @@
       "fail": {
         "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
         "branch": "master",
-        "build_id": "2133962542135906304",
+        "build_id": "2133990547742789632",
         "failure_message": "failed step: e2e-predictor",
         "has_results": false,
         "head_verified": true,
         "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-predictor",
         "no_results_reason": "test_failure",
         "outcome": "fail",
-        "timestamp": "2026-12-18T17:34:25+00:00",
-        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2133962542135906304"
+        "timestamp": "2026-12-18T19:04:18+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2133990547742789632"
       },
       "pass": null
     },
@@ -75880,6 +76921,23 @@
         "timestamp": "2026-12-08T19:11:24+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/1928/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2130350462350659584"
       }
+    },
+    "midstream|opendatahub-io/kserve|e2e-predictor|<job-level>|ca4c6b1197eeef9feb6b32c2796a01d36deb39c4": {
+      "counted": false,
+      "fail": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2134001968832581632",
+        "failure_message": "failed step: Build image kserve-agent from the repository",
+        "has_results": false,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-predictor",
+        "no_results_reason": "setup_failure",
+        "outcome": "fail",
+        "timestamp": "2026-12-18T19:21:38+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2242/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2134001968832581632"
+      },
+      "pass": null
     },
     "midstream|opendatahub-io/kserve|e2e-predictor|<job-level>|cf68b6794131615c419c4a031b892a0ae91d4f9f": {
       "counted": false,
@@ -135546,23 +136604,6 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2201/pull-ci-opendatahub-io-kserve-master-e2e-raw/2124814329076256768"
       }
     },
-    "midstream|opendatahub-io/kserve|e2e-raw|<job-level>|52f829d7298012da878d368f0f12477b2619d41f": {
-      "counted": false,
-      "fail": {
-        "base_sha": "68c4696cf142be2621b59b52ba197a3e31bd900c",
-        "branch": "master",
-        "build_id": "2123138729181712384",
-        "failure_message": null,
-        "has_results": false,
-        "head_verified": true,
-        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
-        "no_results_reason": "setup_failure",
-        "outcome": "fail",
-        "timestamp": "2026-11-18T19:54:01+00:00",
-        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2149/pull-ci-opendatahub-io-kserve-master-e2e-raw/2123138729181712384"
-      },
-      "pass": null
-    },
     "midstream|opendatahub-io/kserve|e2e-raw|<job-level>|5c7f5791d65e5f64b4d7880cd146a81c2f92f8d0": {
       "counted": false,
       "fail": {
@@ -135997,21 +137038,32 @@
       }
     },
     "midstream|opendatahub-io/kserve|e2e-raw|<job-level>|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
-      "counted": false,
+      "counted": true,
       "fail": {
         "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
         "branch": "master",
-        "build_id": "2133634385394536448",
+        "build_id": "2133962547169071104",
         "failure_message": "failed step: e2e-raw",
         "has_results": false,
         "head_verified": true,
         "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
         "no_results_reason": "test_failure",
         "outcome": "fail",
-        "timestamp": "2026-12-17T19:36:42+00:00",
-        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133634385394536448"
+        "timestamp": "2026-12-18T17:36:09+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133962547169071104"
       },
-      "pass": null
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547835064320",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:20:24+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133990547835064320"
+      }
     },
     "midstream|opendatahub-io/kserve|e2e-raw|<job-level>|c55774ca0081144c0911e74e701ae8ad096f9c1c": {
       "counted": false,
@@ -136079,6 +137131,23 @@
         "timestamp": "2026-12-08T19:07:18+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/1928/pull-ci-opendatahub-io-kserve-master-e2e-raw/2130350464535891968"
       }
+    },
+    "midstream|opendatahub-io/kserve|e2e-raw|<job-level>|ca4c6b1197eeef9feb6b32c2796a01d36deb39c4": {
+      "counted": false,
+      "fail": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2134001971349164032",
+        "failure_message": "failed step: Build image kserve-agent from the repository",
+        "has_results": false,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+        "no_results_reason": "setup_failure",
+        "outcome": "fail",
+        "timestamp": "2026-12-18T19:21:39+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2242/pull-ci-opendatahub-io-kserve-master-e2e-raw/2134001971349164032"
+      },
+      "pass": null
     },
     "midstream|opendatahub-io/kserve|e2e-raw|<job-level>|cf68b6794131615c419c4a031b892a0ae91d4f9f": {
       "counted": false,
@@ -137119,6 +138188,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-raw/2131090043962396672"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-raw|batcher/test_raw_batcher.py::test_batcher_raw|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547835064320",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:20:24+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133990547835064320"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-raw|batcher/test_raw_batcher.py::test_batcher_raw|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -138111,6 +139196,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-10T19:25:51+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-raw/2131090043962396672"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-raw|graph/test_inference_graph.py::test_inference_graph_raw_mode_with_hpa|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547835064320",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:20:24+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133990547835064320"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-raw|graph/test_inference_graph.py::test_inference_graph_raw_mode_with_hpa|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -139107,6 +140208,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-raw/2131090043962396672"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-raw|graph/test_inference_graph.py::test_inference_graph_raw_mode|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547835064320",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:20:24+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133990547835064320"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-raw|graph/test_inference_graph.py::test_inference_graph_raw_mode|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -139906,6 +141023,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-10T19:25:51+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-raw/2131090043962396672"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-raw|logger/test_raw_logger.py::test_kserve_logger_cipn|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547835064320",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:20:24+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133990547835064320"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-raw|logger/test_raw_logger.py::test_kserve_logger_cipn|c99951b0c1e62763ece5a51c866adfb1a296938f": {
@@ -140835,6 +141968,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-10T19:25:51+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-raw/2131090043962396672"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-raw|logger/test_raw_logger.py::test_kserve_logger|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547835064320",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:20:24+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133990547835064320"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-raw|logger/test_raw_logger.py::test_kserve_logger|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -141831,6 +142980,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-raw/2131090043962396672"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_autoscaling.py::test_sklearn_scale_raw|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547835064320",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:20:24+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133990547835064320"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_autoscaling.py::test_sklearn_scale_raw|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -142823,6 +143988,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-10T19:25:51+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-raw/2131090043962396672"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_canary_raw_deployment.py::test_canary_create|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547835064320",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:20:24+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133990547835064320"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_canary_raw_deployment.py::test_canary_create|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -143819,6 +145000,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-raw/2131090043962396672"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_canary_raw_deployment.py::test_canary_force_stop|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547835064320",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:20:24+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133990547835064320"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_canary_raw_deployment.py::test_canary_force_stop|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -144811,6 +146008,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-10T19:25:51+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-raw/2131090043962396672"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_canary_raw_deployment.py::test_canary_promote|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547835064320",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:20:24+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133990547835064320"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_canary_raw_deployment.py::test_canary_promote|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -145806,6 +147019,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-10T19:25:51+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-raw/2131090043962396672"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_canary_raw_deployment.py::test_canary_rollback|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547835064320",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:20:24+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133990547835064320"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_canary_raw_deployment.py::test_canary_rollback|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -146814,6 +148043,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-raw/2131090043962396672"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_pod_watch.py::test_event_storm_prevention_init_container_isolation|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547835064320",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:20:24+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133990547835064320"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_pod_watch.py::test_event_storm_prevention_init_container_isolation|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -147806,6 +149051,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-10T19:25:51+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-raw/2131090043962396672"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_pod_watch.py::test_quick_reconciliation_on_init_container_failure|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547835064320",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:20:24+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133990547835064320"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_pod_watch.py::test_quick_reconciliation_on_init_container_failure|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -148802,6 +150063,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-raw/2131090043962396672"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_raw_deployment.py::test_raw_deployment_kserve|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547835064320",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:20:24+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133990547835064320"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_raw_deployment.py::test_raw_deployment_kserve|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -149796,6 +151073,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-raw/2131090043962396672"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_raw_deployment.py::test_raw_deployment_runtime_kserve|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547835064320",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:20:24+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133990547835064320"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_raw_deployment.py::test_raw_deployment_runtime_kserve|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": null,
@@ -150482,6 +151775,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2228/pull-ci-opendatahub-io-kserve-master-e2e-raw/2131468157506818048"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_tracing.py::test_omitted_tracing_has_no_instrumentation_or_spans|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547835064320",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:20:24+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133990547835064320"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-raw|predictor/test_tracing.py::test_omitted_tracing_has_no_instrumentation_or_spans|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": {
@@ -151009,6 +152318,22 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2228/pull-ci-opendatahub-io-kserve-master-e2e-raw/2131468157506818048"
       }
     },
+    "midstream|opendatahub-io/kserve|e2e-raw|transformer/test_tracing.py::test_inbound_traceparent_is_preserved_through_transformer_and_predictor|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547835064320",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:20:24+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133990547835064320"
+      }
+    },
     "midstream|opendatahub-io/kserve|e2e-raw|transformer/test_tracing.py::test_inbound_traceparent_is_preserved_through_transformer_and_predictor|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
       "fail": {
@@ -151534,6 +152859,22 @@
         "outcome": "pass",
         "timestamp": "2026-12-11T20:25:40+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2228/pull-ci-opendatahub-io-kserve-master-e2e-raw/2131468157506818048"
+      }
+    },
+    "midstream|opendatahub-io/kserve|e2e-raw|transformer/test_tracing.py::test_transformer_predictor_trace_is_connected|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
+      "counted": false,
+      "fail": null,
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990547835064320",
+        "has_results": true,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-raw",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:20:24+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-raw/2133990547835064320"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-raw|transformer/test_tracing.py::test_transformer_predictor_trace_is_connected|c8db987c167348bd3fae66fb6086baa672a6603b": {
@@ -152157,23 +153498,6 @@
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2201/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2124814331584450560"
       }
     },
-    "midstream|opendatahub-io/kserve|e2e-tls-scanner|<job-level>|52f829d7298012da878d368f0f12477b2619d41f": {
-      "counted": false,
-      "fail": {
-        "base_sha": "68c4696cf142be2621b59b52ba197a3e31bd900c",
-        "branch": "master",
-        "build_id": "2123138729219461120",
-        "failure_message": null,
-        "has_results": false,
-        "head_verified": true,
-        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner",
-        "no_results_reason": "setup_failure",
-        "outcome": "fail",
-        "timestamp": "2026-11-18T19:54:01+00:00",
-        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2149/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2123138729219461120"
-      },
-      "pass": null
-    },
     "midstream|opendatahub-io/kserve|e2e-tls-scanner|<job-level>|6009accb5eb2eb7ed496c9c950e7d4b5eb12b71b": {
       "counted": false,
       "fail": null,
@@ -152452,15 +153776,15 @@
       "fail": {
         "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
         "branch": "master",
-        "build_id": "2133604789555040256",
-        "failure_message": "failed step: hypershift-hostedcluster-create-hostedcluster",
+        "build_id": "2133977234053009408",
+        "failure_message": "failed step: Build image kserve-agent from the repository",
         "has_results": false,
         "head_verified": true,
         "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner",
         "no_results_reason": "setup_failure",
         "outcome": "fail",
-        "timestamp": "2026-12-17T17:10:20+00:00",
-        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2133604789555040256"
+        "timestamp": "2026-12-18T17:46:17+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2133977234053009408"
       },
       "pass": null
     },
@@ -152553,7 +153877,7 @@
       }
     },
     "midstream|opendatahub-io/kserve|e2e-tls-scanner|<job-level>|c17bb2d6dabac4e537bb58effeca0c0c682dab8c": {
-      "counted": false,
+      "counted": true,
       "fail": {
         "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
         "branch": "master",
@@ -152567,7 +153891,18 @@
         "timestamp": "2026-12-18T17:32:25+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2133962549681459200"
       },
-      "pass": null
+      "pass": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2133990548040585216",
+        "has_results": false,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner",
+        "no_results_reason": null,
+        "outcome": "pass",
+        "timestamp": "2026-12-18T19:22:05+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2133990548040585216"
+      }
     },
     "midstream|opendatahub-io/kserve|e2e-tls-scanner|<job-level>|c8db987c167348bd3fae66fb6086baa672a6603b": {
       "counted": false,
@@ -152632,6 +153967,23 @@
         "timestamp": "2026-12-02T12:14:07+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/1928/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2128083038792323072"
       }
+    },
+    "midstream|opendatahub-io/kserve|e2e-tls-scanner|<job-level>|ca4c6b1197eeef9feb6b32c2796a01d36deb39c4": {
+      "counted": false,
+      "fail": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2134001974704607232",
+        "failure_message": "failed step: Build image kserve-agent from the repository",
+        "has_results": false,
+        "head_verified": true,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner",
+        "no_results_reason": "setup_failure",
+        "outcome": "fail",
+        "timestamp": "2026-12-18T19:21:39+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2242/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2134001974704607232"
+      },
+      "pass": null
     },
     "midstream|opendatahub-io/kserve|e2e-tls-scanner|<job-level>|d593117ecd45192627a8acfd77ec69790e6fff41": {
       "counted": false,
