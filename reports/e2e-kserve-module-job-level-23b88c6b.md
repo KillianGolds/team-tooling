@@ -1,13 +1,8 @@
 `<job-level>`
 
 **Job:** e2e-kserve-module · **Repo:** opendatahub-io/kserve (midstream)
-**Confirmed:** 0 · **Suspected:** 4
-**First seen:** 2026-11-20T19:25:11+00:00 · **Last seen:** 2026-12-18T18:03:44+00:00 · **Tracking since:** 2026-07-07T15:21:10+00:00
-
-### suspected (same_base) at `8e7710acd579`
-- **FAIL** 2026-11-19T21:44:41+00:00 · build `2123510516411273216` · branch `master` · base `1eaf4aede4fe` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2186/pull-ci-opendatahub-io-kserve-master-e2e-kserve-module/2123510516411273216)
-  - no results file: setup_failure
-- **PASS** 2026-11-20T19:25:11+00:00 · build `2123836971708059648` · branch `master` · base `1eaf4aede4fe` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2186/pull-ci-opendatahub-io-kserve-master-e2e-kserve-module/2123836971708059648)
+**Confirmed:** 0 · **Suspected:** 3
+**First seen:** 2026-12-04T02:42:19+00:00 · **Last seen:** 2026-12-18T18:03:44+00:00 · **Tracking since:** 2026-07-07T15:21:10+00:00
 
 ### suspected (same_base) at `e34016911ecc`
 - **FAIL** 2026-12-04T00:20:01+00:00 · build `2128607524998352896` · branch `master` · base `ddb1c88a6828` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2214/pull-ci-opendatahub-io-kserve-master-e2e-kserve-module/2128607524998352896)
