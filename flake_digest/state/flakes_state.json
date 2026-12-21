@@ -12702,11 +12702,6 @@
       "result": "FAILURE",
       "run": true
     },
-    "midstream:opendatahub-io/kserve:e2e-kserve-module:2122510969828544512": {
-      "discarded": false,
-      "result": "FAILURE",
-      "run": true
-    },
     "midstream:opendatahub-io/kserve:e2e-kserve-module:2122778358927331328": {
       "discarded": false,
       "result": "FAILURE",
@@ -13792,6 +13787,11 @@
       "result": "FAILURE",
       "run": true
     },
+    "midstream:opendatahub-io/kserve:e2e-llm-inference-service:2134781993286635520": {
+      "discarded": false,
+      "result": "FAILURE",
+      "run": true
+    },
     "midstream:opendatahub-io/kserve:e2e-predictor:2122688101733109760": {
       "discarded": false,
       "result": "FAILURE",
@@ -14633,6 +14633,11 @@
       "run": true
     },
     "midstream:opendatahub-io/kserve:e2e-predictor:2134016638238855168": {
+      "discarded": false,
+      "result": "FAILURE",
+      "run": true
+    },
+    "midstream:opendatahub-io/kserve:e2e-predictor:2134815041923321856": {
       "discarded": false,
       "result": "FAILURE",
       "run": true
@@ -16138,6 +16143,11 @@
       "run": true
     },
     "midstream:opendatahub-io/kserve:e2e-tls-scanner:2134001974704607232": {
+      "discarded": false,
+      "result": "FAILURE",
+      "run": true
+    },
+    "midstream:opendatahub-io/kserve:e2e-tls-scanner:2134781993320189952": {
       "discarded": false,
       "result": "FAILURE",
       "run": true
@@ -29633,6 +29643,23 @@
         "timestamp": "2026-12-07T16:32:23+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2217/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2129947104792023040"
       }
+    },
+    "midstream|opendatahub-io/kserve|e2e-llm-inference-service|<job-level>|eb7410c591cd20d8479800406f2b85bbec520c5b": {
+      "counted": false,
+      "fail": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2134781993286635520",
+        "failure_message": null,
+        "has_results": false,
+        "head_verified": false,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service",
+        "no_results_reason": "setup_failure",
+        "outcome": "fail",
+        "timestamp": "2026-12-20T22:44:31+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2243/pull-ci-opendatahub-io-kserve-master-e2e-llm-inference-service/2134781993286635520"
+      },
+      "pass": null
     },
     "midstream|opendatahub-io/kserve|e2e-llm-inference-service|<job-level>|ec370f2534b6b161e92df25af19d6c7d80d24788": {
       "counted": false,
@@ -75025,15 +75052,15 @@
       "fail": {
         "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
         "branch": "master",
-        "build_id": "2134016638238855168",
-        "failure_message": null,
+        "build_id": "2134815041923321856",
+        "failure_message": "failed step: Build image kserve-agent from the repository",
         "has_results": false,
-        "head_verified": false,
+        "head_verified": true,
         "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-predictor",
         "no_results_reason": "setup_failure",
         "outcome": "fail",
-        "timestamp": "2026-12-18T20:03:16+00:00",
-        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2237/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2134016638238855168"
+        "timestamp": "2026-12-21T01:22:14+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2237/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2134815041923321856"
       },
       "pass": {
         "base_sha": "04f6fb562a98f20bed7e3dfe67ab5266afec3296",
@@ -151114,6 +151141,23 @@
         "timestamp": "2026-12-07T15:40:54+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2217/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2129947104909463552"
       }
+    },
+    "midstream|opendatahub-io/kserve|e2e-tls-scanner|<job-level>|eb7410c591cd20d8479800406f2b85bbec520c5b": {
+      "counted": false,
+      "fail": {
+        "base_sha": "671e867f8f399c40dfc2ea1219036ba32b5f8103",
+        "branch": "master",
+        "build_id": "2134781993320189952",
+        "failure_message": null,
+        "has_results": false,
+        "head_verified": false,
+        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner",
+        "no_results_reason": "setup_failure",
+        "outcome": "fail",
+        "timestamp": "2026-12-20T22:44:31+00:00",
+        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2243/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2134781993320189952"
+      },
+      "pass": null
     },
     "midstream|opendatahub-io/kserve|e2e-tls-scanner|<job-level>|ecefb35ebc3f470fcdbbf0d8090d84f3bd6fefaa": {
       "counted": false,
