@@ -1,8 +1,8 @@
 `<job-level>`
 
 **Job:** e2e-predictor · **Repo:** opendatahub-io/kserve (midstream)
-**Confirmed:** 2 · **Suspected:** 6
-**First seen:** 2026-11-25T17:34:37+00:00 · **Last seen:** 2026-12-17T15:25:49+00:00 · **Tracking since:** 2026-07-14T03:59:14+00:00
+**Confirmed:** 2 · **Suspected:** 7
+**First seen:** 2026-11-25T17:34:37+00:00 · **Last seen:** 2026-12-21T15:18:28+00:00 · **Tracking since:** 2026-07-14T03:59:14+00:00
 
 ### suspected (same_base) at `30d43077b3c5`
 - **FAIL** 2026-11-25T16:14:31+00:00 · build `2125618474460909568` · branch `master` · base `ddb1c88a6828` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2206/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2125618474460909568)
@@ -48,3 +48,9 @@
   - no results file: setup_failure
   - `failed step: hypershift-hostedcluster-create-hostedcluster`
 - **PASS** 2026-12-16T00:47:48+00:00 · build `2132979481642536960` · branch `master` · base `04f6fb562a98` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2237/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2132979481642536960)
+
+### suspected (same_base) at `c17bb2d6daba`
+- **FAIL** 2026-12-21T13:15:18+00:00 · build `2134988400590065664` · branch `master` · base `671e867f8f39` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2134988400590065664)
+  - no results file: test_failure
+  - `failed step: e2e-predictor`
+- **PASS** 2026-12-21T15:18:28+00:00 · build `2135012842376531968` · branch `master` · base `671e867f8f39` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-predictor/2135012842376531968)
