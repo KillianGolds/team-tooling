@@ -1,8 +1,8 @@
 `<job-level>`
 
 **Job:** e2e-tls-scanner · **Repo:** opendatahub-io/kserve (midstream)
-**Confirmed:** 0 · **Suspected:** 9
-**First seen:** 2026-11-25T17:27:02+00:00 · **Last seen:** 2026-12-18T19:22:05+00:00 · **Tracking since:** 2026-11-10T22:15:15+00:00
+**Confirmed:** 0 · **Suspected:** 10
+**First seen:** 2026-11-25T17:27:02+00:00 · **Last seen:** 2026-12-21T17:13:22+00:00 · **Tracking since:** 2026-11-10T22:15:15+00:00
 
 ### suspected (same_base) at `30d43077b3c5`
 - **FAIL** 2026-11-25T16:15:03+00:00 · build `2125618474523824128` · branch `master` · base `ddb1c88a6828` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2206/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2125618474523824128)
@@ -56,3 +56,9 @@
   - no results file: test_failure
   - `failed step: setup-llmisvc`
 - **PASS** 2026-12-18T19:22:05+00:00 · build `2133990548040585216` · branch `master` · base `671e867f8f39` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2226/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2133990548040585216)
+
+### suspected (base_moved) at `a1eda412d1f4`
+- **FAIL** 2026-12-21T12:26:06+00:00 · build `2134983305685110784` · branch `master` · base `671e867f8f39` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2134983305685110784)
+  - no results file: setup_failure
+  - `failed step: Build image kserve-agent from the repository`
+- **PASS** 2026-12-21T17:13:22+00:00 · build `2135047756719329280` · branch `master` · base `0fbb5c8c1da9` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2207/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2135047756719329280)
