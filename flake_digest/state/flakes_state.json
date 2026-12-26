@@ -12,36 +12,6 @@
     "window": "state is a rolling window since v4: occurrences, sha_index entries and processed builds older than the window are pruned each run (git history of this file keeps every prior snapshot). FlakeRecord counts cover the window; first_seen_ever survives pruning."
   },
   "build_timings": {
-    "midstream:opendatahub-io/kserve:e2e-graph:2116252517951082496": {
-      "files_expected": 1,
-      "files_parsed": 1,
-      "result": "SUCCESS",
-      "test_count": 11,
-      "test_phase_s": 2107.004893732,
-      "tests_total_s": 4646.143,
-      "truncated": false,
-      "wall_clock_s": 4838
-    },
-    "midstream:opendatahub-io/kserve:e2e-graph:2116300939194273792": {
-      "files_expected": 1,
-      "files_parsed": 1,
-      "result": "FAILURE",
-      "test_count": 11,
-      "test_phase_s": 5470.289701358,
-      "tests_total_s": 28155.548,
-      "truncated": false,
-      "wall_clock_s": 8918
-    },
-    "midstream:opendatahub-io/kserve:e2e-graph:2116347446693990400": {
-      "files_expected": 1,
-      "files_parsed": 1,
-      "result": "SUCCESS",
-      "test_count": 11,
-      "test_phase_s": 2083.402982958,
-      "tests_total_s": 4648.437,
-      "truncated": false,
-      "wall_clock_s": 5364
-    },
     "midstream:opendatahub-io/kserve:e2e-graph:2116427386093309952": {
       "files_expected": 1,
       "files_parsed": 1,
@@ -1762,66 +1732,6 @@
       "truncated": null,
       "wall_clock_s": 9851
     },
-    "midstream:opendatahub-io/kserve:e2e-llm-inference-service:2116252517988831232": {
-      "files_expected": 1,
-      "files_parsed": 1,
-      "result": "FAILURE",
-      "test_count": 50,
-      "test_phase_s": 4022.449832779,
-      "tests_total_s": 6470.837,
-      "truncated": false,
-      "wall_clock_s": 6914
-    },
-    "midstream:opendatahub-io/kserve:e2e-llm-inference-service:2116268747822993408": {
-      "files_expected": 1,
-      "files_parsed": 1,
-      "result": "SUCCESS",
-      "test_count": 50,
-      "test_phase_s": 3799.882580841,
-      "tests_total_s": 6340.437,
-      "truncated": false,
-      "wall_clock_s": 7199
-    },
-    "midstream:opendatahub-io/kserve:e2e-llm-inference-service:2116288696230612992": {
-      "files_expected": 1,
-      "files_parsed": 1,
-      "result": "FAILURE",
-      "test_count": 50,
-      "test_phase_s": 3773.238779082,
-      "tests_total_s": 6280.157,
-      "truncated": false,
-      "wall_clock_s": 7201
-    },
-    "midstream:opendatahub-io/kserve:e2e-llm-inference-service:2116300939856973824": {
-      "files_expected": 1,
-      "files_parsed": 1,
-      "result": "SUCCESS",
-      "test_count": 50,
-      "test_phase_s": 4007.124556544,
-      "tests_total_s": 6561.401,
-      "truncated": false,
-      "wall_clock_s": 7362
-    },
-    "midstream:opendatahub-io/kserve:e2e-llm-inference-service:2116347446735933440": {
-      "files_expected": 0,
-      "files_parsed": 0,
-      "result": "FAILURE",
-      "test_count": null,
-      "test_phase_s": 601.36008628,
-      "tests_total_s": null,
-      "truncated": null,
-      "wall_clock_s": 4168
-    },
-    "midstream:opendatahub-io/kserve:e2e-llm-inference-service:2116348494267551744": {
-      "files_expected": 1,
-      "files_parsed": 1,
-      "result": "SUCCESS",
-      "test_count": 50,
-      "test_phase_s": 3687.781643008,
-      "tests_total_s": 6140.108,
-      "truncated": false,
-      "wall_clock_s": 6999
-    },
     "midstream:opendatahub-io/kserve:e2e-llm-inference-service:2116425144413982720": {
       "files_expected": 1,
       "files_parsed": 1,
@@ -3222,46 +3132,6 @@
       "truncated": false,
       "wall_clock_s": 6777
     },
-    "midstream:opendatahub-io/kserve:e2e-predictor:2116252518072717312": {
-      "files_expected": 1,
-      "files_parsed": 1,
-      "result": "FAILURE",
-      "test_count": 57,
-      "test_phase_s": 4184.097850058,
-      "tests_total_s": 18116.213,
-      "truncated": true,
-      "wall_clock_s": 7425
-    },
-    "midstream:opendatahub-io/kserve:e2e-predictor:2116288696255778816": {
-      "files_expected": 1,
-      "files_parsed": 1,
-      "result": "SUCCESS",
-      "test_count": 78,
-      "test_phase_s": 1583.587455198,
-      "tests_total_s": 5800.627,
-      "truncated": false,
-      "wall_clock_s": 4913
-    },
-    "midstream:opendatahub-io/kserve:e2e-predictor:2116300940398039040": {
-      "files_expected": 1,
-      "files_parsed": 1,
-      "result": "SUCCESS",
-      "test_count": 78,
-      "test_phase_s": 1622.997134308,
-      "tests_total_s": 5947.595,
-      "truncated": false,
-      "wall_clock_s": 5218
-    },
-    "midstream:opendatahub-io/kserve:e2e-predictor:2116347446782070784": {
-      "files_expected": 1,
-      "files_parsed": 1,
-      "result": "SUCCESS",
-      "test_count": 78,
-      "test_phase_s": 1670.849155851,
-      "tests_total_s": 6203.226,
-      "truncated": false,
-      "wall_clock_s": 5071
-    },
     "midstream:opendatahub-io/kserve:e2e-predictor:2116427386164613120": {
       "files_expected": 1,
       "files_parsed": 1,
@@ -4451,36 +4321,6 @@
       "tests_total_s": 5954.041,
       "truncated": false,
       "wall_clock_s": 7796
-    },
-    "midstream:opendatahub-io/kserve:e2e-raw:2116252518114660352": {
-      "files_expected": 2,
-      "files_parsed": 2,
-      "result": "SUCCESS",
-      "test_count": 20,
-      "test_phase_s": 882.497858069,
-      "tests_total_s": 1884.524,
-      "truncated": false,
-      "wall_clock_s": 3822
-    },
-    "midstream:opendatahub-io/kserve:e2e-raw:2116300940062494720": {
-      "files_expected": 2,
-      "files_parsed": 2,
-      "result": "SUCCESS",
-      "test_count": 20,
-      "test_phase_s": 1019.369543677,
-      "tests_total_s": 1872.902,
-      "truncated": false,
-      "wall_clock_s": 4269
-    },
-    "midstream:opendatahub-io/kserve:e2e-raw:2116347446815625216": {
-      "files_expected": 2,
-      "files_parsed": 2,
-      "result": "SUCCESS",
-      "test_count": 20,
-      "test_phase_s": 966.211157932,
-      "tests_total_s": 2005.427,
-      "truncated": false,
-      "wall_clock_s": 4264
     },
     "midstream:opendatahub-io/kserve:e2e-raw:2116427386214944768": {
       "files_expected": 2,
@@ -26919,22 +26759,6 @@
         "outcome": "pass",
         "timestamp": "2026-12-04T12:09:15+00:00",
         "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2164/pull-ci-opendatahub-io-kserve-master-e2e-kserve-module/2128796340270927872"
-      }
-    },
-    "midstream|opendatahub-io/kserve|e2e-kserve-module|<job-level>|417f864f16da5d7d3cb2691f9adc30f580778d92": {
-      "counted": false,
-      "fail": null,
-      "pass": {
-        "base_sha": "ddb1c88a6828263f1c841527ebe53d0de8681940",
-        "branch": "master",
-        "build_id": "2125674590314172416",
-        "has_results": false,
-        "head_verified": true,
-        "job_name": "pull-ci-opendatahub-io-kserve-master-e2e-kserve-module",
-        "no_results_reason": null,
-        "outcome": "pass",
-        "timestamp": "2026-11-25T20:49:34+00:00",
-        "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2208/pull-ci-opendatahub-io-kserve-master-e2e-kserve-module/2125674590314172416"
       }
     },
     "midstream|opendatahub-io/kserve|e2e-kserve-module|<job-level>|4872e389f9af5933fc7872d62e8da3cf96b4b47f": {
