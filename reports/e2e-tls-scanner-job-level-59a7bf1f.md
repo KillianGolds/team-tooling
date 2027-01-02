@@ -1,20 +1,8 @@
 `<job-level>`
 
 **Job:** e2e-tls-scanner · **Repo:** opendatahub-io/kserve (midstream)
-**Confirmed:** 0 · **Suspected:** 11
-**First seen:** 2026-12-02T20:24:09+00:00 · **Last seen:** 2026-12-22T17:56:49+00:00 · **Tracking since:** 2026-11-10T22:15:15+00:00
-
-### suspected (same_base) at `39b9d0bd9662`
-- **FAIL** 2026-12-02T16:36:44+00:00 · build `2128155942968102912` · branch `master` · base `ddb1c88a6828` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2206/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2128155942968102912)
-  - no results file: setup_failure
-  - `failed step: hypershift-hostedcluster-create-hostedcluster`
-- **PASS** 2026-12-02T20:24:09+00:00 · build `2128203952783626240` · branch `master` · base `ddb1c88a6828` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2206/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2128203952783626240)
-
-### suspected (same_base) at `797ba3a991ea`
-- **FAIL** 2026-12-02T17:29:09+00:00 · build `2128174635533996032` · branch `master` · base `ddb1c88a6828` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2210/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2128174635533996032)
-  - no results file: setup_failure
-  - `failed step: hypershift-hostedcluster-create-hostedcluster`
-- **PASS** 2026-12-02T23:26:34+00:00 · build `2128254142345383936` · branch `master` · base `ddb1c88a6828` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2210/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2128254142345383936)
+**Confirmed:** 0 · **Suspected:** 9
+**First seen:** 2026-12-08T00:13:32+00:00 · **Last seen:** 2026-12-22T17:56:49+00:00 · **Tracking since:** 2026-11-10T22:15:15+00:00
 
 ### suspected (same_base) at `3548ca731024`
 - **FAIL** 2026-12-07T20:22:57+00:00 · build `2130023997071429632` · branch `master` · base `2b03e46a6e0d` · [prow](https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/opendatahub-io_kserve/2215/pull-ci-opendatahub-io-kserve-master-e2e-tls-scanner/2130023997071429632)
